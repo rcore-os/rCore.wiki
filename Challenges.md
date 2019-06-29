@@ -1,5 +1,11 @@
 # rCore挑战项目
 
+* [支持最新rust编译器](#支持最新rust编译器)
+* [FAT32文件系统](#FAT32文件系统)
+* [移植 Tokio](#移植-tokio)
+* [移植基于rustc/cargo的编译环境](#移植基于rustccargo的编译环境)
+* [移植python/go/java的编译环境](#移植pythongojava的编译环境)
+* [ARM-64/RISC-V 32/64位支持](#arm-64risc-v-3264位支持)
 
 ## 支持最新rust编译器
 用最新的rust编译器（2019.07.01以后）能编译并正确运行rCore操作系统
@@ -165,5 +171,5 @@ https://github.com/LearningOS/rcore_step_by_step/
 ### 导师
 贾越凯
 
-### 困难
+### 难度
 较难
