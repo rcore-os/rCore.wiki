@@ -10,7 +10,7 @@
 
 ## step 1 搭建开发环境
 
-## step 2 一步一步开发操作系统
+## step 2 一步一步开发操作系统--based on qemu （预计时间28天）
 ### lab1 
 ### lab2 
 ### lab3 
@@ -19,3 +19,5 @@
 ### lab6 
 ### lab7 
 ### lab8 
+
+## step 3 一步一步开发操作系统--based on real riscv （预计时间14天）
