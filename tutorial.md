@@ -19,7 +19,7 @@
 1. 阅读书籍
  - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf)
 1. 练习
- - 学习完毕后，完成risc-v系统结构考试（由老师出题）
+ - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
 
 ## step 2 开发操作系统--based on qemu （预计时间28天）
 ### lab0 搭建开发环境
