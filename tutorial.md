@@ -5,9 +5,9 @@
 1. 阅读书籍
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
  - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
-1. 编程练习
+1. 练习
 
-具体安排是基于笨办法学python/ruby的书籍和例子，用rust进行编程
+具体安排是基于笨办法学python/ruby的书籍和例子，用rust进行编程练习
  - 参考[Learn Python 3 The Hard Way 中文版](https://github.com/Kivy-CN/lmpythw-zh)
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
  - 要求用rust语言编写完成基于“笨办法学***”书中描述的45道题目。
