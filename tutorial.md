@@ -1,5 +1,5 @@
 ## rCore Summer of Code
-- [rCore Summer of Code](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
+- [rCore Summer of Code介绍](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
 
 ## 课程准备
 ### step 0 自学rust编程（预计时间14天）
