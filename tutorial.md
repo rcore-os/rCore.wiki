@@ -26,7 +26,7 @@
  - [CS140e Assignment 1 Phase 1: Ferris Wheel](https://cs140e.sergio.bz/assignments/1-shell/#phase-1-ferris-wheel)
  - [笨办法学Python续 中文版](https://github.com/Kivy-CN/lmpythw-zh)
    - [笨办法学Python续练习题实现](https://github.com/zedshaw/learn-more-python-the-hard-way-solutions)
- - [codes of learn GO the hard way](https://github.com/sunfmin/learn_go_the_hard_way)
+ - [codes of learn Go the hard way](https://github.com/sunfmin/learn_go_the_hard_way)
 
 3. 通过要求
 - 学习完毕后，RUST编程考试（由老师出题，学生完成笔试），通过后才能进入下一阶段学习。没通过的将被淘汰。
