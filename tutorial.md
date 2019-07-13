@@ -17,6 +17,11 @@
 
 参考练习：[CS140e Assignment 1 Phase 1: Ferris Wheel](https://cs140e.sergio.bz/assignments/1-shell/#phase-1-ferris-wheel)
 
+3. 通过要求
+- 学习完毕后，RUST编程考试（由老师出题，学生完成笔试），通过后才能进入下一阶段学习。没通过的将被淘汰。
+- 考试方式（上机考试，要求在3小时内完成3到RUST编程题目）
+- 考试时间（7月20日晚上19:00~22:00）
+
 ## step 1 自学risc-v系统结构（预计时间7天）
 要求有基本计算机组成原理，计算机系统结构基础。
 
