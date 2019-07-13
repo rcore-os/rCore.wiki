@@ -18,6 +18,7 @@
  - 参考[Learn Python 3 The Hard Way 中文版](https://github.com/Kivy-CN/lmpythw-zh)
    - [python3语言练习题实现](https://github.com/zedshaw/learn-python3-thw-code)
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
+   - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
  - 如有技术问题，直接在[对应issues](https://github.com/chyyuu/learn-rust-the-hard-way/issues)中提出
 
 参考练习：[CS140e Assignment 1 Phase 1: Ferris Wheel](https://cs140e.sergio.bz/assignments/1-shell/#phase-1-ferris-wheel)
