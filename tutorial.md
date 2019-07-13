@@ -12,7 +12,7 @@
 2. 编程练习题
 
 具体安排是基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现45道以上的编程练习题
- - 要求用rust语言编写完成基于“笨办法学***”书中描述的45道题目。 
+ - 要求用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目。 
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
    - [C语言练习题实现](https://github.com/zedshaw/learn-c-the-hard-way-lectures)
  - 参考[Learn Python 3 The Hard Way 中文版](https://github.com/Kivy-CN/lmpythw-zh)
