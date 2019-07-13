@@ -16,6 +16,7 @@
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
    - [C语言练习题实现](https://github.com/zedshaw/learn-c-the-hard-way-lectures)
  - 参考[Learn Python 3 The Hard Way 中文版](https://github.com/Kivy-CN/lmpythw-zh)
+   - [python3语言练习题实现](https://github.com/zedshaw/learn-python3-thw-code)
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
  - 如有技术问题，直接在[对应issues](https://github.com/chyyuu/learn-rust-the-hard-way/issues)中提出
 
