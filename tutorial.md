@@ -1,3 +1,6 @@
+## rCore Summer of Code
+- [rCore Summer of Code](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
+
 ## 课程准备
 ### step 0 自学rust编程（预计时间14天）
 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
