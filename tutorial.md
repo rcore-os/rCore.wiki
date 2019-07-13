@@ -15,7 +15,8 @@
  - 要求用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目。 
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
    - [C语言练习题实现](https://github.com/zedshaw/learn-c-the-hard-way-lectures)
- - 参考[Learn Python 3 The Hard Way 中文版](https://github.com/Kivy-CN/lmpythw-zh)
+ - 参考[Learn Python 3 The Hard Way 视屏](https://www.bilibili.com/video/av25675370?from=search&seid=15962373731896636968)
+   - [LP3THW英文版和code]（https://github.com/cnR1ce/Learn-Python-3-the-Hard-Way）
    - [python3语言练习题实现](https://github.com/zedshaw/learn-python3-thw-code)
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
