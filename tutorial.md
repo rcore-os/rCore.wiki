@@ -38,6 +38,7 @@
 
 1. 阅读书籍
  - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf)
+ - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/)
 > RISCV 有没有 step-by-step 的练习和教程？
 
 2. 练习
