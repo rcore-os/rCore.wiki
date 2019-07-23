@@ -42,6 +42,10 @@
 
 > 目前没有面向系统编程用的RISCV step-by-step 的练习和教程
 
+2. 其他参考学习信息
+ - [Berkeley CS61C: Great Ideas in Computer Architecture (Machine Structures)](http://www-inst.eecs.berkeley.edu/~cs61c/sp18/)
+ - [在线编译模拟RISC-V](https://venus.cs61c.org/)
+
 2. 练习
  - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
 
