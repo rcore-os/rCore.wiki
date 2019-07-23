@@ -46,7 +46,7 @@
  - [Berkeley CS61C: Great Ideas in Computer Architecture (Machine Structures)](http://www-inst.eecs.berkeley.edu/~cs61c/sp18/)
  - [在线编译模拟RISC-V](https://venus.cs61c.org/)
 
-2. 练习
+3. 练习
  - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
 
 ## step 2 开发操作系统--based on qemu （预计时间28天）
