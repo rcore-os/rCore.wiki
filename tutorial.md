@@ -49,7 +49,7 @@
  - [SiFive u74-core-complex-manual](https://sifive.cdn.prismic.io/sifive%2Fef288900-c959-4e6f-9ae5-e4a04d64fb69_u74-core-complex-manual-v19.05.pdf)
  - [SiFive u74mc-core-complex-manual](https://sifive.cdn.prismic.io/sifive%2F7381941c-37ac-44a3-bae4-691f2633ee7e_u74mc-core-complex-manual-v19.05.pdf)
  - [C_lang-based-uCore-Kernel os labs](https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/)
-
+ - [riscv-sbi-spec](https://github.com/riscv/riscv-sbi-doc/blob/master/riscv-sbi.adoc)
 3. 练习与测验
  - [平时课后练习](https://github.com/LearningOS/rcore_step_by_step/issues/2)
  - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
