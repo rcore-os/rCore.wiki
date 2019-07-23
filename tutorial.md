@@ -50,6 +50,7 @@
  - [C_lang-based-uCore-Kernel os labs](https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/)
 
 3. 练习
+ - [平时课后练习](https://github.com/LearningOS/rcore_step_by_step/issues/2)
  - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
 
 ## step 2 开发操作系统--based on qemu （预计时间28天）
