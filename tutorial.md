@@ -37,8 +37,8 @@
 要求有基本计算机组成原理，计算机系统结构基础。
 
 1. 阅读书籍
- - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf)
- - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/)
+ - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf) 重点是第10章
+ - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
 
 > 目前没有面向系统编程用的RISCV step-by-step 的练习和教程
 
