@@ -45,6 +45,8 @@
 2. 其他参考学习信息
  - [Berkeley CS61C: Great Ideas in Computer Architecture (Machine Structures)](http://www-inst.eecs.berkeley.edu/~cs61c/sp18/)
  - [在线编译模拟RISC-V](https://venus.cs61c.org/)
+ - [SiFive u74-core-complex-manual](https://sifive.cdn.prismic.io/sifive%2Fef288900-c959-4e6f-9ae5-e4a04d64fb69_u74-core-complex-manual-v19.05.pdf)
+ - [SiFive u74mc-core-complex-manual](https://sifive.cdn.prismic.io/sifive%2F7381941c-37ac-44a3-bae4-691f2633ee7e_u74mc-core-complex-manual-v19.05.pdf)
 
 3. 练习
  - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
