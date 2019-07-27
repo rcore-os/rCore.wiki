@@ -58,19 +58,24 @@
 ## Labs
 ### Lab1：boot与中断
 #### TA 陈嘉杰
-step：
 
-1. 独立可执行程序
+### 自学材料
+#### 阅读文档
+- https://github.com/chyyuu/ucore_os_lab/blob/riscv32-priv-1.10/docs/riscv-overview.md
+- https://github.com/chyyuu/ucore_os_lab/blob/riscv32-priv-1.10/docs/toolchain-overview.md
+- https://github.com/chyyuu/ucore_os_lab/blob/riscv32-priv-1.10/docs/lab1.md
+- [RUST独立式可执行程序](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E7%8B%AC%E7%AB%8B%E5%BC%8F%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F.md)
+- [RUST最小化内核](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E6%9C%80%E5%B0%8F%E5%8C%96%E5%86%85%E6%A0%B8.md)
+- [格式化输出](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E6%A0%BC%E5%BC%8F%E5%8C%96%E8%BE%93%E5%87%BA.md)
+- [中断处理](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/Trap.md)
 
-2. 最小化内核
+#### 分析并编译运行代码
+- https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/labcodes_answer/lab0_0
+- https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/labcodes_answer/lab1
+- [rcore codes](https://github.com/LearningOS/rcore_step_by_step)
+  - From d614c1a456cd0e8a90f1d6e4630c3e36a120a58b To 30d346bfa2638932118b91bf6a5cc4ad10675a2a
 
-3. 格式化输出
-
-4. Trap
-
-5. 时钟中断
-
-练习：
+#### 练习
 
 * 简单：修改时钟中断的频率，实现 1s 定时输出。
 * 中等：在 panic 时输出函数调用栈信息。
