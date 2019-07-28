@@ -56,6 +56,10 @@
 
 ## step 2 开发操作系统--based on qemu （预计时间28天）
 ## Labs
+### Lab0:了解写RUST写OS的相关综述信息
+- [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
+- [视频：半个世纪过去了，是时候用Rust重写操作系统了吗？（CC字幕）](https://www.bilibili.com/video/av44834267?from=search&seid=4162693380754135939)
+
 ### Lab1：boot与中断
 #### TA 陈嘉杰
 
