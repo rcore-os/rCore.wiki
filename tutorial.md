@@ -60,7 +60,7 @@
 - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
 - [视频：半个世纪过去了，是时候用Rust重写操作系统了吗？（CC字幕）](https://www.bilibili.com/video/av44834267?from=search&seid=4162693380754135939)
 - [视频+PPT：金枪鱼之夜：陈嘉杰同学介绍 rCore v0.2.0 实现历程和进展](https://tuna.moe/event/2019/rcore-os/)
-
+- [PPT: 尝试用RUST写教学操作系统](http://s4lab.ustc.edu.cn/_upload/article/files/57/c6/a2ce9bd84b2ab411967842a1334d/27730908-ef69-4827-98a7-8e387875b39b.pdf)
 ### Lab1：boot与中断
 #### TA 陈嘉杰
 
