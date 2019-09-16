@@ -184,4 +184,9 @@ step：
 * 困难：实现创建、删除文件的系统调用，能够在用户程序中创建删除文件
 
 
-## step 3 开发操作系统--based on real riscv （预计时间14天）
+## step 3 [结业项目] 
+完成下列项目之一，即可结业，老师会在网络上公布已完成的结业项目和完成者名单
+
+### 把rcore step by step 移植到荔枝派开发板（基于rv64 2 cores）上 
+
+### [其他挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)
