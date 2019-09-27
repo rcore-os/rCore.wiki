@@ -41,12 +41,12 @@
  - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf) 重点是第10章
  - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
 
-
-## the doc of rcore step by step
+2. rcore文档
+### the doc of rcore step by step
  - [rcore step-by-step 的教程](https://learningos.github.io/rcore_step_by_step_webdoc/)
 
 
-2. 其他参考学习信息
+3. 其他参考学习信息
  - [Berkeley CS61C: Great Ideas in Computer Architecture (Machine Structures)](http://www-inst.eecs.berkeley.edu/~cs61c/sp18/)
  - [在线编译模拟RISC-V](https://venus.cs61c.org/)
  - [SiFive u74-core-complex-manual](https://sifive.cdn.prismic.io/sifive%2Fef288900-c959-4e6f-9ae5-e4a04d64fb69_u74-core-complex-manual-v19.05.pdf)
