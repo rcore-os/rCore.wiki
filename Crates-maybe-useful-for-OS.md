@@ -8,8 +8,12 @@
 
 ## Thread
 
-* [tokio_timer](https://docs.rs/tokio-timer): Timer based on hashed timing wheel.
 * [tokio_executor](https://docs.rs/tokio-executor): Future executor.
+
+## Timer
+
+* [tokio_timer](https://docs.rs/tokio-timer): Timer based on hashed timing wheel.
+* [ferris](https://docs.rs/ferris): A hierarchical timer wheel.
 
 ## Network
 
