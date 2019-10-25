@@ -1,3 +1,7 @@
+## `#[no_std]`
+
+* [hashbrown](https://rust-lang.github.io/hashbrown): `HashSet` & `HashMap` without std
+
 ## Memory
 
 * [slab](https://docs.rs/slab): Pre-allocated storage for a uniform data type.
