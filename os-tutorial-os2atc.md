@@ -37,7 +37,7 @@
  - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf) 重点是第10章
  - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
 
-### step 3 阅读rcore os kernel实验文档并搭建实验环境
+### step 2 阅读rcore os kernel实验文档并搭建实验环境
 #### 阅读在线文档和代码
  - [rcore step-by-step tutorial](https://rcore-os.github.io/rCore_tutorial_doc/)
  - [rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/tree/src-20191210)
