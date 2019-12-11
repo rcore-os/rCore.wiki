@@ -1,0 +1,72 @@
+# OS Tutorial on OS2ATC2019 2019.12.15
+## 介绍
+**学习写OS不是那么难--基于RUST语言 && 面向RISC-V CPU**
+
+学习写操作系统内核很困难吗？我们认为这是过去的历史了。如果你有一定的基础，比如有数据结构和编程能力，且愿意学习新知识，比如学习RUST语言编程和RISC-V CPU的一些与OS相关的硬件知识，那么你会发现，也许学习写一个OS不是那么困难的事情。在这个tutorial中，我们讲介绍如何一步一步地设计并实现从OS加载，启动到能够运行应用程序的6个阶段步骤，让你体会到采用新技术和新思路来实现一个面向特定领域的OS不是那么困难。也许在未来的AIoT领域，你可以实现自己的OS。
+
+### 适合人群
+有较强编程能力的高年级本科生，研究生和工程师；从事系统软件相关研究/开发的从业者。尤其适合：深入地系统化学习；追求技术细节和技术突破。 先修要求：1、较强编程能力；2、提前自学RUST语言编程 3、了解计算机组成原理和RISC-V CPU
+
+### 时间地点
+12月15日上午 9:00～12:00
+
+深圳市鹏城实验室（到后请询问具体上课地点）
+
+## 提前准备
+### step 0 理解基于RUST语言的编程
+要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
+
+#### 阅读书籍并多做练习题
+ - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
+ - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
+
+
+### step 1 理解RISC-V CPU
+要求有基本计算机组成原理，计算机系统结构基础。
+
+####  阅读书籍
+ - 自学[PPT for RIS-V特权指令级架构](https://content.riscv.org/wp-content/uploads/2018/05/riscv-privileged-BCN.v7-2.pdf)
+ - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf) 重点是第10章
+ - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
+
+### step 3 阅读rcore os kernel实验文档并搭建实验环境
+#### 阅读在线文档和代码
+ - [rcore step-by-step tutorial](https://rcore-os.github.io/rCore_tutorial_doc/)
+ - [rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/tree/src-20191210)
+
+#### 建立实验环境
+ - [基于实验楼的在线实验环境](https://www.shiyanlou.com/) 
+ - [基于docker的本地实验环境](https://rcore-os.github.io/rCore_tutorial_doc/)
+
+
+#### 了解写RUST写OS的相关综述信息
+ - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
+ - [视频：半个世纪过去了，是时候用Rust重写操作系统了吗？（CC字幕）](https://www.bilibili.com/video/av44834267?from=search&seid=4162693380754135939)
+ - [视频+PPT：金枪鱼之夜：陈嘉杰同学介绍 rCore v0.2.0 实现历程和进展](https://tuna.moe/event/2019/rcore-os/)
+ - [PPT: 尝试用RUST写教学操作系统](http://s4lab.ustc.edu.cn/_upload/article/files/57/c6/a2ce9bd84b2ab411967842a1334d/27730908-ef69-4827-98a7-8e387875b39b.pdf)
+
+
+#### 加入微信群
+
+![os tutorial微信群](oswxq.png "os tutorial微信群")
+
+## 培训内容
+ - 写OS变得容易了--RUST和RISC-V对OS设计实现的改变
+ - 独立式可执行程序
+ - 最小化内核
+ - 中断
+ - 内存管理
+ - 内存虚拟化
+ - 内核线程
+ - 线程调度
+ - 用户线程
+ - 文件系统
+
+
+
+## 毕业项目 
+完成下列项目之一，即可完成毕业，我们会在网络上公布已完成的毕业项目和完成者名单
+
+### 把rcore移植到荔枝派开发板（基于k210 CPU, 2 cores, rv64）上 
+
+### [其他挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)

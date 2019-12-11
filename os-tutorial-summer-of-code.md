@@ -1,4 +1,4 @@
-## rCore Summer of Code
+## OS Tutorial Summer of Code 2019.07.03
 - [rCore Summer of Code介绍](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
 
 ## 课程准备
