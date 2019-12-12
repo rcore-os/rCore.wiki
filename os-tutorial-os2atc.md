@@ -43,9 +43,31 @@
  - [rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/tree/src-20191210)
 
 #### 建立实验环境
- - [基于实验楼的在线实验环境](https://www.shiyanlou.com/) 
- - [基于docker的本地实验环境](https://rcore-os.github.io/rCore_tutorial_doc/)
+#####  基于实验楼的在线实验环境(建设中...)
+https://www.shiyanlou.com/ 
 
+##### 基于docker的本地实验环境
+运行实验  
+
+本实验支持docker环境下开展，在docker hub上已有可用的docker环境，在当前目录下运行`make docker`将会从云端拉取docker镜像，并将当前目录挂载到/mnt位置。
+
+```shell
+# ---在本机环境中的命令---	
+git clone https://github.com/rcore-os/rCore_tutorial  # 取得os tutorial: rcore step by step 源码
+cd rCore_tutorial # 进入实验项目目录
+make docker # 建立本机docker环境并进入docker中的终端
+
+# ---在docker实验环境中的命令---
+cd /mnt
+# 然后可以进行编译/qemu中运行实验。例如：
+cd usr
+make user_img
+cd ../os
+make build
+make run
+```
+
+如有兴趣，也可以自行构建/调整docker镜像，相关的Dockerfile文件在当前目录下，我们提供了`make docker_build`命令来帮助构建，详情请看Dockerfile和Makefile
 
 #### 了解写RUST写OS的相关综述信息
  - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
