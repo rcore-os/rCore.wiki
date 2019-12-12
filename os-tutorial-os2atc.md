@@ -55,7 +55,7 @@ https://www.shiyanlou.com/
 ##### 基于docker的本地实验环境
 运行实验  
 
-本实验支持docker环境下开展，在docker hub上已有可用的docker环境，在当前目录下运行`make docker`将会从云端拉取docker镜像，并将当前目录挂载到/mnt位置。
+本实验支持docker环境下开展，在docker hub上已有可用的docker环境，在当前目录下运行`make docker`将会从云端拉取docker镜像，并将当前目录挂载到/mnt位置。参考的准备命令如下：
 
 ```shell
 # ---在本机环境中的命令---	
