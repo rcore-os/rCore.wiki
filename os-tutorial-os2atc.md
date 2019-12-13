@@ -45,8 +45,8 @@
 
 ### step 2 阅读rcore os kernel实验文档并搭建实验环境
 #### 阅读代码和在线文档
- - [实验代码：rcore step-by-step tutorial](https://rcore-os.github.io/rCore_tutorial_doc/)
- - [实验文档：rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/tree/src-20191210)
+ - [实验文档：rcore step-by-step tutorial](https://rcore-os.github.io/rCore_tutorial_doc/)
+ - [实验代码：rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/)
 
 #### 建立实验环境
 #####  基于实验楼的在线实验环境(编程环境可用，文档建设中...)
