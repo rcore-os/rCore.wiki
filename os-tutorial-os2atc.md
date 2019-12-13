@@ -49,8 +49,9 @@
  - [实验文档：rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/tree/src-20191210)
 
 #### 建立实验环境
-#####  基于实验楼的在线实验环境(建设中...)
-https://www.shiyanlou.com/ 
+#####  基于实验楼的在线实验环境(编程环境可用，文档建设中...)
+请访问[课程网页](https://www.shiyanlou.com/courses/1481)，验证码为：wfkblCQp  
+远程桌面实验环境中已经配置好运行实验所需的环境并clone了rCore_tutorial仓库到家目录下。  
 
 ##### 基于docker的本地实验环境
 运行实验  
