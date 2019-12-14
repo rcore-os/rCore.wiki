@@ -45,6 +45,7 @@
 
 ### step 2 阅读rcore os kernel实验文档并搭建实验环境
 #### 阅读代码和在线文档
+ - [实验ppt: rcore step-by-step tutorial](https://rcore-os.github.io/rCore_tutorial_doc/os2atc2019/os2atc.html)
  - [实验文档：rcore step-by-step tutorial](https://rcore-os.github.io/rCore_tutorial_doc/)
  - [实验代码：rcore step-by-step code](https://github.com/rcore-os/rCore_tutorial/)
 
@@ -88,17 +89,22 @@ make run
 
 ![os tutorial微信群](oswxq.png "os tutorial微信群")
 
-## 培训内容
- - 写OS变得容易了--RUST和RISC-V对OS设计实现的改变
- - 独立式可执行程序
- - 最小化内核
- - 中断
- - 内存管理
- - 内存虚拟化
- - 内核线程
- - 线程调度
- - 用户线程
- - 文件系统
+## 日程安排
+- 9:00 开始
+- 9:15 Intro结束
+- 9:20 第一章讲完
+- 9:45 第二章讲完
+- 休息1
+- 9:50 开始第三章
+- 10:05 开始第四章
+- 10:20 开始第五章
+- 10:35 第五章讲完
+- 休息2
+- 10:40 开始第六章
+- 10:50 开始第七章
+- 11:00 开始第八章
+- 11:10 总结 Demo
+- 11:20 交流讨论
 
 ## 毕业项目 
 完成下列项目之一，即可完成毕业，我们会在网络上公布已完成的毕业项目和完成者名单
