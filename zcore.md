@@ -17,8 +17,8 @@
 ## meeting 20191125
 - 参加者：cy,wrj,dzy,pql,jyk
 - 内容纪要：
- - wrj介绍zircon架构
- - pql介绍zircon编译运行
+ - 介绍各自的进展（忙于学业，几乎都没进展）
+ - 定下下周小目标，rcore的trait化，实现interrupt trait
 
 
 ## meeting 20191115
@@ -57,6 +57,15 @@ P.S:康总对WRJ投身此项目表示抗议,近期目标或将延误。
 
 ### 下周安排
 调研学习各组kobject的syscall接口,掌握语义和使用方法。并做报告。
+
+## meeting 20191107 (first meeting)
+2019.11.07 11:30-12:30 FIT 3-106
+参会人员:CY,PQL, WRJ, DZY, JYK, LFY
+
+- 内容纪要：
+ - wrj介绍zircon架构
+ - pql介绍zircon编译运行
+ - 想象zircon用rust重写的可能性和困难
 
 ## plan 20191115
 
