@@ -1,4 +1,4 @@
-#rcore的明年研发计划
+#rcore的2020研发计划
 ## 教学
 - rcore on rv 进一步引入2020春季本科os课大实验
 - *rustify zircon using rcore* 尝试引入2020春季研究生aos课程内容和实验
