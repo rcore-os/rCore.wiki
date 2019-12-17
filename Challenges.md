@@ -188,3 +188,14 @@ https://github.com/LearningOS/rcore_step_by_step/
 
 ### 进度
 正在进展中
+
+## 纯研究
+- how to verify rustlang-based kernel
+- how to analysis the WCET feature of rcore
+- how to assembly kernel by trait
+- how to add hot-fix support on rcore
+- the equivalence between of rcore and ucore
+- rcore for labeled-riscv
+- rcore for xpc
+- rcore for user-level interrupt
+- ......
