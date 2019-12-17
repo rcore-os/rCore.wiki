@@ -21,6 +21,43 @@
  - pql介绍zircon编译运行
 
 
+## meeting 20191115
+2019.11.15 11:30-12:30 东主楼9-415
+参会人员:PQL, WRJ, DZY, JYK, ZYR, WYS(特邀专家)
+
+### 目前进展
+- DZY:成功运行zircon,开始大致了解代码结构,学习背景知识,如:动态链接库,vDSO等
+- JYK:成功clone
+- PQL:调研event
+- WRJ:成功让PanQL/zircon项目在macOS上编译运行
+
+### 讨论内容
+- WYS:建议top-down 读代码,了解内核整体结构
+- WRJ:讲了一下《zCore开发计划》
+- JYK:Zircon对ARM的支持情况?Arch相关部分是否属于KernelObject?
+- ......
+
+### 任务分锅
+每人负责一组Kernel Object,日后依次完成以下工作:
+- 调研接口:主要看zircon的[syscall文档](https://github.com/PanQL/zircon/blob/master/docs/syscalls.md)
+- 调研实现:主要看zircon的C++代码(大体如何实现,和哪些其它模块有交互)
+- 实现为Rust crate,能够独立在用户态测试
+- 集成到zCore中,接上syscall,编写用户态小程序测试
+
+KernelObject分配:
+- PQL: IPC: Channel, FIFO, Socket
+- WRJ: Tasks: Thread, Process, Job
+- JYK: Memory: VMO, VMAR
+- ZYR: Signal: Event, Futex, Object, Handle, Resource
+- DZY: Driver: Interrupt, Port
+
+最近两周内 WRJ 和 PQL 一起先基于rCore搭一个zCore框架出来,能够运行第一个用户程序,并输出
+Hello。
+P.S:康总对WRJ投身此项目表示抗议,近期目标或将延误。
+
+### 下周安排
+调研学习各组kobject的syscall接口,掌握语义和使用方法。并做报告。
+
 ## plan 20191115
 
 ### 近期目标:Helloworld
