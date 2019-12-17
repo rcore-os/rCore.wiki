@@ -7,6 +7,7 @@
 * [移植python/go/java的编译环境](#移植pythongojava的编译环境)
 * [ARM-64/RISC-V 32/64位支持](#arm-64risc-v-3264位支持)
 * [rustify zircon](#用rust重写zircon)
+* [纯研究](#纯研究)
 
 ## 支持最新rust编译器
 用最新的rust编译器（2019.07.01以后）能编译并正确运行rCore操作系统
@@ -198,4 +199,5 @@ https://github.com/LearningOS/rcore_step_by_step/
 - rcore for labeled-riscv
 - rcore for xpc
 - rcore for user-level interrupt
+- normal app can run in kernel 
 - ......
