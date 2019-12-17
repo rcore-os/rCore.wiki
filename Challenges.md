@@ -176,4 +176,15 @@ https://github.com/LearningOS/rcore_step_by_step/
 较难
 
 ## 用rust重写zircon
-### 进展中
+
+### 细节
+我们发现zircon的某些特征与rust语言本身的一些特征有相似之处，所以想在rcore已有trait的基础上，用rust重写zircon --zcore，看看能否把二者的独特性结合起来。
+
+### 预期的结果
+该项目的预期结果是zcore基于rust语言编写，且与zircon的向上功能（syscall等）兼容。
+
+### 技能优先
+有C++/rust语言经验者优先。
+
+### 进度
+正在进展中
