@@ -33,8 +33,8 @@
 #### 阅读书籍并多做练习题
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
  - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
- - [Rust 版本指南](https://rustwiki.org/zh-CN/edition-guide/)
-
+  - [在线试验场](https://www.shiyanlou.com/courses/1499)
+ - [Rust 版本指南](https://rustwiki.org/zh-CN/edition-guide/) 
 ### step 1 理解RISC-V CPU
 要求有基本计算机组成原理，计算机系统结构基础。
 
