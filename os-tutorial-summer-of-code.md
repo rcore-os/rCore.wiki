@@ -5,15 +5,16 @@
 ### step 0 自学rust编程（预计时间14天）
 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
 
-1. 阅读书籍
+1. 自学：阅读书籍
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
  - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
-
-2. 编程练习题
-小练习题
+ - [RUST编程之道](https://item.jd.com/12479415.html)
+   - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
+ - [深入浅出Rust](https://item.jd.com/12429296.html)
+2. 编程：小练习题
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
 
-3. 100行内的中小练习题
+3. 编程：100行内的中小练习题
 
 具体安排是基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现45道以上的编程练习题
  - 要求用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目。 
@@ -26,13 +27,15 @@
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
  - 如有技术问题，直接在[对应issues](https://github.com/chyyuu/learn-rust-the-hard-way/issues)中提出
 
-4. 额外参考练习：
+4. 编程：额外参考练习：
  - [CS140e Assignment 1 Phase 1: Ferris Wheel](https://cs140e.sergio.bz/assignments/1-shell/#phase-1-ferris-wheel)
  - [笨办法学Python续 中文版](https://github.com/Kivy-CN/lmpythw-zh)
    - [笨办法学Python续练习题实现](https://github.com/zedshaw/learn-more-python-the-hard-way-solutions)
  - [codes of learn Go the hard way](https://github.com/sunfmin/learn_go_the_hard_way)
 
-5. 通过要求
+5. 考试：
+
+通过要求
 - 学习完毕后，RUST编程考试（由老师出题，学生完成笔试），通过后才能进入下一阶段学习。没通过的将被淘汰。
 - 考试方式（上机考试，要求在3小时内完成3道RUST编程题目）
 - 考试时间（XX月XX日晚上19:00~22:00）
