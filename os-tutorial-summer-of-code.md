@@ -1,4 +1,4 @@
-## OS Tutorial Summer of Code 2019.07.03
+## OS Tutorial Summer of Code 2020
 - [rCore Summer of Code介绍](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
 
 ## 课程准备
@@ -10,6 +10,10 @@
  - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
 
 2. 编程练习题
+小练习题
+ - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
+
+100行内的中小练习题
 
 具体安排是基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现45道以上的编程练习题
  - 要求用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目。 
