@@ -2,7 +2,7 @@
 - [rCore Summer of Code介绍](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
 
 ## 课程准备
-### step 0 自学rust编程（预计时间14天）
+### step 0 自学rust编程（预计时间7天）
 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
 
 1. 自学：阅读书籍
@@ -64,7 +64,7 @@
  - [平时课后练习](https://github.com/LearningOS/rcore_step_by_step/issues/2)
  - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
 
-## step 2 开发操作系统--based on qemu （预计时间28天）
+## step 2 开发操作系统--based on qemu （预计时间14天）
 ## Labs
 ### Lab0:了解写RUST写OS的相关综述信息
 - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
@@ -126,7 +126,7 @@ step：
 * 中等：实现延迟映射物理内存
 * 困难：实现 页面置换 或 写时复制 机制
 
-### Lab4：内核线程
+### Lab4：内核线程&用户进程
 #### TA 王润基 贾越凯
 step：
 
@@ -140,21 +140,8 @@ step：
 * 中等：重新实现一遍线程管理器
 * 困难：实现一个基于 [Future](https://doc.rust-lang.org/core/future/trait.Future.html) 的执行调度框架
 
-### Lab5：用户进程
-#### TA 戴臻旸 贾越凯
-step：
 
-1. 用户进程的创建
-
-2. 将内核服务提供给用户进程的接口
-
-练习：
-
-* 简单：实现 `fork()` 系统调用（只需实现 mm copy，其他部分使用（并不存在的）已有框架）
-* 中等：实现用户态信号，可以只包含 SIGSEGV 作为示例
-* 困难：实现类似 `clone()` 的系统调用，并在用户态实现类似 `pthread_create` 的函数
-
-### Lab6：调度
+### Lab5：调度
 #### TA 戴臻旸
 step：
 
@@ -172,7 +159,7 @@ step：
 似乎困难太困难了，那可以改成
 * 困难：实现 CPU affinity
 
-### Lab7：同步互斥
+### Lab6：同步互斥
 #### TA 潘庆霖
 step：
 
@@ -181,22 +168,3 @@ step：
 * 中等：在用户态运行“哲学家就餐问题”
 * 困难：实现条件变量，并使用条件变量在用户态运行“哲学家就餐问题”
 
-### Lab8：文件系统
-#### TA 潘庆霖
-step：
-
-1. 文件系统
-
-练习：
-
-* 简单：实现只读文件SFS系统
-* 中等：实现可读可写的SFS文件系统
-* 困难：实现创建、删除文件的系统调用，能够在用户程序中创建删除文件
-
-
-## step 3 [毕业项目] 
-完成下列项目之一，即可完成毕业，我们会在网络上公布已完成的毕业项目和完成者名单
-
-### 把rcore step by step 移植到荔枝派开发板（基于rv64 2 cores）上 
-
-### [其他挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)
