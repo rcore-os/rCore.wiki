@@ -49,8 +49,8 @@
  - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
 
 2. rcore文档
-### the doc of rcore step by step
- - [rcore step-by-step 的教程](https://learningos.github.io/rcore_step_by_step_webdoc/)
+### rcore tutorial
+ - [rcore tutorial教程 第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/)
 
 
 3. 其他参考学习信息
@@ -67,104 +67,45 @@
 ## step 2 开发操作系统--based on qemu （预计时间14天）
 ## Labs
 ### Lab0:了解写RUST写OS的相关综述信息
+#### 实验指导
+ - [Lab0 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-0/guide/intro.html)
+
+#### 其他阅读文档
 - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
 - [视频：半个世纪过去了，是时候用Rust重写操作系统了吗？（CC字幕）](https://www.bilibili.com/video/av44834267?from=search&seid=4162693380754135939)
 - [视频+PPT：金枪鱼之夜：陈嘉杰同学介绍 rCore v0.2.0 实现历程和进展](https://tuna.moe/event/2019/rcore-os/)
 - [PPT: 尝试用RUST写教学操作系统](http://s4lab.ustc.edu.cn/_upload/article/files/57/c6/a2ce9bd84b2ab411967842a1334d/27730908-ef69-4827-98a7-8e387875b39b.pdf)
-### Lab1：boot与中断
-#### TA 陈嘉杰
 
-### 自学材料
-#### 阅读文档
-- https://github.com/chyyuu/ucore_os_lab/blob/riscv32-priv-1.10/docs/riscv-overview.md
-- https://github.com/chyyuu/ucore_os_lab/blob/riscv32-priv-1.10/docs/toolchain-overview.md
-- https://github.com/chyyuu/ucore_os_lab/blob/riscv32-priv-1.10/docs/lab1.md
+### Lab1：boot与中断
+
+#### 实验指导
+ - [Lab1 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-1/guide/intro.html)
+
+#### 其他阅读文档
+- https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/riscv-overview.md
+- https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/toolchain-overview.md
+- https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/lab1.md
 - [RUST独立式可执行程序](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E7%8B%AC%E7%AB%8B%E5%BC%8F%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F.md)
 - [RUST最小化内核](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E6%9C%80%E5%B0%8F%E5%8C%96%E5%86%85%E6%A0%B8.md)
 - [格式化输出](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E6%A0%BC%E5%BC%8F%E5%8C%96%E8%BE%93%E5%87%BA.md)
 - [中断处理](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/Trap.md)
 
-#### 分析并编译运行代码
-- https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/labcodes_answer/lab0_0
-- https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/labcodes_answer/lab1
-- [rcore codes](https://github.com/LearningOS/rcore_step_by_step)
-  - From d614c1a456cd0e8a90f1d6e4630c3e36a120a58b To 30d346bfa2638932118b91bf6a5cc4ad10675a2a
-
-#### 练习
-
-* 简单：修改时钟中断的频率，实现 1s 定时输出。
-* 中等：在 panic 时输出函数调用栈信息。
-* 中等：为 trap.asm 添加浮点寄存器的保存。
-* 困难：获取启动时 bootloader 提供的 device tree 信息，解析内容并输出。
 
 ### Lab2：物理内存管理
-#### TA 陈嘉杰 刘丰源
-step：
-
-1. 页表简介
-
-2. 内存分配
-
-练习：
-
-* 简单：阅读 Cargo.toml 中的 `buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" }` 代码，理解物理内存分配，了解内存分配算法。
-
-* 中等：修改 Cargo.toml 中的 `buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" }` ，参考示例代码，自己实现一个内存分配算法，用自己仓库的链接替换掉上述链接，同时为自己的代码实现正确性检察函数。
-
-* 困难：当堆空间不足的时候，进行堆空间的扩张。
+#### 实验指导
+ - [Lab2 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-2/guide/intro.html)
 
 ### Lab3：虚拟内存管理
-#### TA 王润基 刘丰源
-step：
+#### 实验指导
+ - [Lab3 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-3/guide/intro.html)
 
-1. 创建页表
-
-练习：
-
-* 超简单：阅读 riscv-privileged-v1.10: 4.3.2 Virtual Address Translation Process
-* 简单：实现页表的基本操作（`map`, `unmap`, `translate_page`）
-* 中等：实现延迟映射物理内存
-* 困难：实现 页面置换 或 写时复制 机制
-
-### Lab4：内核线程&用户进程
-#### TA 王润基 贾越凯
-step：
-
-1. 内核线程
-
-2. 线程调度
-
-练习：
-
-* 简单：重写上下文切换函数
-* 中等：重新实现一遍线程管理器
-* 困难：实现一个基于 [Future](https://doc.rust-lang.org/core/future/trait.Future.html) 的执行调度框架
+### Lab4：内核线程&用户进程&调度
+ - [Lab4 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-4/guide/intro.html)
 
 
-### Lab5：调度
-#### TA 戴臻旸
-step：
+### Lab5：块设备和文件系统
+ - [Lab5 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-5/guide/intro.html)
 
-1. 内核内的调度算法
-
-2. 调度子系统给用户程序的接口
-
-练习：
-
-* 简单：实现无优先级的 RR 调度
-* 中等：实现有优先级的 Stride 调度、证明 Stride 调度的关键结论、实现 `nice(prio)` 系统调用
-* 困难：修改调度框架，支持线程组：每个线程组可以设置自己的调度器.
-  实现（例如）`sched_setscheduler(thr_id, policy, param)`.
-
-似乎困难太困难了，那可以改成
-* 困难：实现 CPU affinity
-
-### Lab6：同步互斥
-#### TA 潘庆霖
-step：
-
-练习：
-* 简单：实现一个互斥锁Mutex，并将其用于协调多个线程的命令行输出
-* 中等：在用户态运行“哲学家就餐问题”
-* 困难：实现条件变量，并使用条件变量在用户态运行“哲学家就餐问题”
+### Lab6：加载执行文件形成用户进程
+ - [Lab6 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-6/guide/intro.html)
 
