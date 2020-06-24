@@ -43,10 +43,11 @@
 ## step 1 自学risc-v系统结构（预计时间7天）
 要求有基本计算机组成原理，计算机系统结构基础。
 
-1. 阅读书籍
+1. 阅读书籍和在线课程
  - 自学[PPT for RIS-V特权指令级架构](https://content.riscv.org/wp-content/uploads/2018/05/riscv-privileged-BCN.v7-2.pdf)
  - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf) 重点是第10章
  - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
+ - [计算机组成与设计：RISC-V 浙大在线课程](http://www.icourse163.org/course/ZJU-1452997167) 这是完整的一门课，不要求全部看完
 
 2. rcore文档
 ### rcore tutorial
