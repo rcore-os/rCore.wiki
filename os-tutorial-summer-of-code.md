@@ -3,6 +3,8 @@
 
 欢迎在校学生在2020年暑假参加鹏城实验室与清华大学举办的**OS Tutorial Summer of Code 2020**活动，本次活动分为两个阶段**rCore Labs Tutorial**和[zCore操作系统研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code) 。如有兴趣参加，请发个人简历给 yuchen AT tsinghua.edu.cn ，获得邀请后，将开始参与如下面所示的**rCore Labs Tutorial**活动。完成本次活动的同学将获得鹏城实验室资助，到鹏城实验室进行为期一个月的实习，开展[zCore操作系统研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
 
+注意：如果已经掌握RUST编程，可以跳过step 0；如果已经掌握RISC-V，可以跳过step 1；如果没学过OS课，建议选择一门在线OS课程学习一下。
+
 ## 课程准备
 ### step 0 自学rust编程（预计时间7天）
 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
