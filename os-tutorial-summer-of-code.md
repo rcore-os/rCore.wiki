@@ -1,6 +1,8 @@
 ## OS Tutorial Summer of Code 2020
 - [rCore Summer of Code介绍](https://github.com/LearningOS/rcore_step_by_step/wiki/rCore-Summer-of-Code)
 
+欢迎在校学生参加鹏城实验室与清华大学举办的**OS Tutorial Summer of Code 2020**。如愿意参加，请发个人建立给 yuchen AT tsinghua.edu.cn ，获得邀请后，将开始参与此次活动。通过本次活动的同学将获得鹏城实验室资助，到鹏城实验室实习，开展zCore操作系统研究(https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
+
 ## 课程准备
 ### step 0 自学rust编程（预计时间7天）
 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
@@ -111,3 +113,15 @@
 ### Lab6：加载执行文件形成用户进程
  - [Lab6 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-6/guide/intro.html)
 
+
+## 技术指导委员会
+- 张汉东
+- 向勇  
+- 陈渝
+
+## 助教
+- 王润基
+- 吴一帆
+- 刘丰源
+- 涂轶翔
+- 赵成钢
