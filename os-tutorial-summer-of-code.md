@@ -35,12 +35,9 @@
    - [笨办法学Python续练习题实现](https://github.com/zedshaw/learn-more-python-the-hard-way-solutions)
  - [codes of learn Go the hard way](https://github.com/sunfmin/learn_go_the_hard_way)
 
-5. 考试：
 
-通过要求
-- 学习完毕后，RUST编程考试（由老师出题，学生完成笔试），通过后才能进入下一阶段学习。没通过的将被淘汰。
-- 考试方式（上机考试，要求在3小时内完成3道RUST编程题目）
-- 考试时间（XX月XX日晚上19:00~22:00）
+5. 通过要求
+ - 基本掌握RUST编程，能读懂下面的rCore tutorial的代码。
 
 ## step 1 自学risc-v系统结构（预计时间7天）
 要求有基本计算机组成原理，计算机系统结构基础。
@@ -64,9 +61,10 @@
  - [SiFive u74mc-core-complex-manual](https://sifive.cdn.prismic.io/sifive%2F7381941c-37ac-44a3-bae4-691f2633ee7e_u74mc-core-complex-manual-v19.05.pdf)
  - [C_lang-based-uCore-Kernel os labs](https://github.com/chyyuu/ucore_os_lab/tree/riscv32-priv-1.10/)
  - [riscv-sbi-spec](https://github.com/riscv/riscv-sbi-doc/blob/master/riscv-sbi.adoc)
-3. 练习与测验
- - [平时课后练习](https://github.com/LearningOS/rcore_step_by_step/issues/2)
- - 学习完毕后，通过risc-v系统结构考试（由老师出题，学生完成笔试）
+
+3. 通过要求
+
+- 掌握RUST编程，能修改下面的rCore tutorial的代码，理解RISC-V与OS相关的硬件特性（中断，异常，系统调用，寄存器，特权级，MMU...）。
 
 ## step 2 开发操作系统--based on qemu （预计时间14天）
 ## Labs
@@ -113,6 +111,8 @@
 ### Lab6：加载执行文件形成用户进程
  - [Lab6 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-6/guide/intro.html)
 
+### 通过要求
+完成上面的Lab1-6
 
 ## 技术指导委员会
 - 张汉东
