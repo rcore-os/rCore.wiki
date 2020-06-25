@@ -19,9 +19,10 @@
  - [RUST编程之道](https://item.jd.com/12479415.html)
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
+
 2. 编程：小练习题
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
- - 要求：小练习全部通过
+ - 要求：小练习全部通过。提交在自己在github的公开repo上。
 
 3. 编程：100行内的中小练习题
 
@@ -34,7 +35,7 @@
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
 
- - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目中的20道。 
+ - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的题目中的15道题目。提交在自己在github的公开repo上。
 
 5. 通过基本要求
  - 基本掌握RUST编程，能理解下面的rCore tutorial中的文档和代码。
