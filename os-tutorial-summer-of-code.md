@@ -24,7 +24,7 @@
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
  - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
 
-3. 编程：100行内的中小练习题
+3. 编程：100行左右的中小练习题
 
 基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现15道以上的编程练习题
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
