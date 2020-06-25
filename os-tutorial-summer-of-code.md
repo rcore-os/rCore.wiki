@@ -22,11 +22,11 @@
 
 2. 编程：小练习题
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
- - 要求：小练习全部通过。提交在自己在github的公开repo上。
+ - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
 
 3. 编程：100行内的中小练习题
 
-具体安排是基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现45道以上的编程练习题
+基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现15道以上的编程练习题
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
    - [C语言练习题实现](https://github.com/zedshaw/learn-c-the-hard-way-lectures)
  - 参考[Learn Python 3 The Hard Way 视屏](https://www.bilibili.com/video/av25675370?from=search&seid=15962373731896636968)
@@ -35,7 +35,7 @@
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
 
- - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的题目中的15道题目。提交在自己在github的公开repo上。
+ - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的题目中的15道以上的题目。代码和README提交在自己在github的公开repo上。
 
 5. 通过基本要求
  - 基本掌握RUST编程，能理解下面的rCore tutorial中的文档和代码。
