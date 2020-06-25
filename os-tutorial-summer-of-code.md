@@ -4,7 +4,7 @@
 欢迎在校学生在2020年暑假参加鹏城实验室与清华大学举办的**OS Tutorial Summer of Code 2020**活动，本次活动分为两个阶段**rCore Labs Tutorial**和[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code) 。如有兴趣参加，请发个人简历给 yuchen AT tsinghua.edu.cn ，获得邀请后，将开始参与如下面所示的**rCore Labs Tutorial**活动。完成本次活动的同学将获得鹏城实验室资助，到鹏城实验室进行为期一个月的实习，开展[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
 
 ### 相关信息：
-- **注意：**为及时了解和指导同学的学习和实践情况，本次活动要求学生把每日学习实践的过程记录在自己github的公开repo上。可参见[学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)
+- **注意：** 为及时了解和指导同学的学习和实践情况，本次活动要求学生把每日学习实践的过程记录在自己github的公开repo上。可参见[学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)
 - 如果已经掌握RUST编程，可以跳过step 0；如果已经掌握RISC-V，可以跳过step 1；如果没学过OS课，建议选择一门在线OS课程学习一下。
 - [Rust语言在StackOverflow上连续第5次（2016--2020）获得“最受程序员喜爱的语言”评比第一名](https://stackoverflow.blog/2020/06/05/why-the-developers-who-use-rust-love-it-so-much/)
 - [RISC-V 基金会总部于2020年3月正式迁移至瑞士](https://riscv.org/risc-v-history/)
