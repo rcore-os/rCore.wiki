@@ -5,7 +5,7 @@
 
 ### 相关信息：
 - 如果已经掌握RUST编程，可以跳过step 0；如果已经掌握RISC-V，可以跳过step 1；如果没学过OS课，建议选择一门在线OS课程学习一下。
-- [Rust语言在StackOverflow上连续第5次（2016--2020）夺得最受程序员喜爱的语言评比第一名](https://stackoverflow.blog/2020/06/05/why-the-developers-who-use-rust-love-it-so-much/)
+- [Rust语言在StackOverflow上连续第5次（2016--2020）获得“最受程序员喜爱的语言”评比第一名](https://stackoverflow.blog/2020/06/05/why-the-developers-who-use-rust-love-it-so-much/)
 - [RISC-V 基金会总部于2020年3月正式迁移至瑞士](https://riscv.org/risc-v-history/)
 
 ## 课程准备
