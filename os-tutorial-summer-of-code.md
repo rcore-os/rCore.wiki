@@ -92,11 +92,6 @@
 - https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/riscv-overview.md
 - https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/toolchain-overview.md
 - https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/lab1.md
-- [RUST独立式可执行程序](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E7%8B%AC%E7%AB%8B%E5%BC%8F%E5%8F%AF%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F.md)
-- [RUST最小化内核](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E6%9C%80%E5%B0%8F%E5%8C%96%E5%86%85%E6%A0%B8.md)
-- [格式化输出](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/%E6%A0%BC%E5%BC%8F%E5%8C%96%E8%BE%93%E5%87%BA.md)
-- [中断处理](https://github.com/LearningOS/rcore_step_by_step/blob/master/docs/Trap.md)
-
 
 ### Lab2：物理内存管理
 #### 实验指导
