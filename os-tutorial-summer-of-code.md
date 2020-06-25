@@ -21,6 +21,7 @@
  - [深入浅出Rust](https://item.jd.com/12429296.html)
 2. 编程：小练习题
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
+ - 要求：小练习全部通过
 
 3. 编程：100行内的中小练习题
 
