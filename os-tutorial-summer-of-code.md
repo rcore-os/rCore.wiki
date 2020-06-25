@@ -114,7 +114,9 @@
  - [Lab6 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-6/guide/intro.html)
 
 ### 通过要求
-完成上面的Lab1-6
+- 通过阅读文档，代码，分析运行过程等能理解上面的Lab1-6的内容
+- 具备了能在Lab1-6的基础上完成类似Lab1-6内容的实际能力（比如实现一个OS课上讲过的页面置换算法，调度算法，中断处理例程等）
+- 提交学习完Lab1-6的学习报告（如果实现了类似Lab1-6的代码，可提交实现的新代码）
 
 ## 技术指导委员会
 - 张汉东
