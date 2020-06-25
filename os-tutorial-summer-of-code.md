@@ -26,7 +26,6 @@
 3. 编程：100行内的中小练习题
 
 具体安排是基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现45道以上的编程练习题
- - 要求用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目。 
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
    - [C语言练习题实现](https://github.com/zedshaw/learn-c-the-hard-way-lectures)
  - 参考[Learn Python 3 The Hard Way 视屏](https://www.bilibili.com/video/av25675370?from=search&seid=15962373731896636968)
@@ -35,16 +34,10 @@
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
 
+ - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的45道题目中的20道。 
 
-4. 编程：额外参考练习：
- - [CS140e Assignment 1 Phase 1: Ferris Wheel](https://cs140e.sergio.bz/assignments/1-shell/#phase-1-ferris-wheel)
- - [笨办法学Python续 中文版](https://github.com/Kivy-CN/lmpythw-zh)
-   - [笨办法学Python续练习题实现](https://github.com/zedshaw/learn-more-python-the-hard-way-solutions)
- - [codes of learn Go the hard way](https://github.com/sunfmin/learn_go_the_hard_way)
-
-
-5. 通过要求
- - 基本掌握RUST编程，能读懂下面的rCore tutorial的代码。
+5. 通过基本要求
+ - 基本掌握RUST编程，能理解下面的rCore tutorial中的文档和代码。
 
 ## step 1 自学risc-v系统结构（预计时间7天）
 要求有基本计算机组成原理，计算机系统结构基础。
