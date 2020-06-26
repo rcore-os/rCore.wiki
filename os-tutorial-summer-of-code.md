@@ -81,7 +81,7 @@
  - [Lab0 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-0/guide/intro.html)
 
 #### 其他阅读文档
-- [操作系统(RISC-V)清华在线课程](https://next.xuetangx.com/course/thu08091002729/3175284?fromArray=search_result) 这是完整的一门课，不要求全部看完，请根据自己的需求选择。
+- [操作系统(RISC-V)清华在线课程,2020春季](https://next.xuetangx.com/course/thu08091002729/3175284?fromArray=search_result) 这是完整的一门课，不要求全部看完，请根据自己的需求选择。
 - [Rust语言操作系统的设计与实现,王润基本科毕设论文,2019](https://github.com/rcore-os/zCore/wiki/files/wrj-thesis.pdf)
 - [zCore操作系统内核的设计与实现,潘庆霖本科毕设论文,2020](https://github.com/rcore-os/zCore/wiki/files/pql-%E6%AF%95%E8%AE%BE%E8%AE%BA%E6%96%87.pdf)
 - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
