@@ -65,16 +65,8 @@
  - [计算机组成与设计：RISC-V 教材](https://item.jd.com/12887758.html)  选择感兴趣的看，不要求全部看完
  - [计算机组成与设计：RISC-V 浙大在线课程](http://www.icourse163.org/course/ZJU-1452997167) 这是完整的一门课，不要求全部看完
 
-2. rcore文档
-### rcore tutorial
- - [rcore tutorial教程 第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/)
-
-
-3. 其他参考学习信息
+2. 其他参考学习信息
  - [Berkeley CS61C: Great Ideas in Computer Architecture (Machine Structures)](http://www-inst.eecs.berkeley.edu/~cs61c/sp18/)
- - [在线编译模拟RISC-V](https://venus.cs61c.org/)
- - [C_lang-based-uCore-Kernel os labs](https://github.com/chyyuu/ucore_os_lab/tree/riscv64-priv-1.10/)
- - [riscv-sbi-spec](https://github.com/riscv/riscv-sbi-doc/blob/master/riscv-sbi.adoc)
 
 3. 通过要求
 
@@ -90,10 +82,12 @@
 
 #### 其他阅读文档
 - [操作系统(RISC-V)清华在线课程](https://next.xuetangx.com/course/thu08091002729/3175284?fromArray=search_result) 这是完整的一门课，不要求全部看完，请根据自己的需求选择。
+- [Rust语言操作系统的设计与实现,王润基本科毕设论文,2019](https://github.com/rcore-os/zCore/wiki/files/wrj-thesis.pdf)
+- [zCore操作系统内核的设计与实现,潘庆霖本科毕设论文,2020](https://github.com/rcore-os/zCore/wiki/files/pql-%E6%AF%95%E8%AE%BE%E8%AE%BA%E6%96%87.pdf)
 - [Rust-OS-comparison](https://github.com/LearningOS/rcore_step_by_step/wiki/Rust-OS-comparison)
 - [视频：半个世纪过去了，是时候用Rust重写操作系统了吗？（CC字幕）](https://www.bilibili.com/video/av44834267?from=search&seid=4162693380754135939)
-- [视频+PPT：金枪鱼之夜：陈嘉杰同学介绍 rCore v0.2.0 实现历程和进展](https://tuna.moe/event/2019/rcore-os/)
-- [PPT: 尝试用RUST写教学操作系统](https://s4plus.ustc.edu.cn/_upload/article/files/57/c6/a2ce9bd84b2ab411967842a1334d/27730908-ef69-4827-98a7-8e387875b39b.pdf)
+- [视频+PPT：金枪鱼之夜：陈嘉杰同学介绍 rCore v0.2.0 实现历程和进展, 2019](https://tuna.moe/event/2019/rcore-os/)
+- [PPT: 尝试用RUST写教学操作系统, 2018](https://s4plus.ustc.edu.cn/_upload/article/files/57/c6/a2ce9bd84b2ab411967842a1334d/27730908-ef69-4827-98a7-8e387875b39b.pdf)
 
 ### Lab1：boot与中断
 
