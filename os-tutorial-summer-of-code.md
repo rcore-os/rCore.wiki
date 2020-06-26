@@ -11,8 +11,16 @@
 
 ## 课程准备
 ### step 0 自学rust编程（预计时间7天）
-要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
 
+#### 7天内高效学习 Rust 建议：
+前提条件： 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
+
+1. 通过阅读和练习 [《 Rust by Example 》]([Introduction - Rust By Example](https://doc.rust-lang.org/rust-by-example/))  ，全面梳理一遍 Rust 语法。期间可参考书目：（《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（两天）
+2. 重点阅读《Rust 编程之道》 （第三、四、五章，理解类型系统和所有权；第九章，理解错误处理； 第十三章，理解Unsafe Rust） （一天）
+3. 完成《Rust 编程之道》第十章的完整示例代码，掌握Cargo和模块系统。（一天）
+4. 尝试完成编程小练习。（三天）
+
+#### 自学材料和练习要求: 
 1. 自学：阅读书籍
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
  - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
@@ -40,9 +48,15 @@
 5. 通过基本要求
  - 基本掌握RUST编程，能理解下面的rCore tutorial中的文档和代码。
 
-## step 1 自学risc-v系统结构（预计时间7天）
-要求有基本计算机组成原理，计算机系统结构基础。
 
+### step 1 自学risc-v系统结构（预计时间7天）
+
+#### 7天内高效学习 RISC-V 体系结构建议：
+前提条件：要求有基本计算机组成原理，计算机系统结构基础。
+
+1.阅读《计算机组成与设计（RISC-V版）》第一、二章，可以在整体结构上对 RISC-V 体系建立基本认知。 再进行后面的学习比较有效果。
+
+#### 自学材料和练习要求: 
 1. 阅读书籍和在线课程
  - 自学[PPT for RIS-V特权指令级架构](https://content.riscv.org/wp-content/uploads/2018/05/riscv-privileged-BCN.v7-2.pdf)
  - 自学[RISC-V手册：一本开源指令集的指南](http://crva.io/documents/RISC-V-Reader-Chinese-v2p1.pdf) 重点是第10章
@@ -65,8 +79,10 @@
 
 - 掌握RUST编程，能修改下面的rCore tutorial的代码，理解RISC-V与OS相关的硬件特性（中断，异常，系统调用，寄存器，特权级，MMU...）。
 
-## step 2 开发操作系统--based on qemu （预计时间14天）
-## Labs
+### step 2 开发操作系统--based on qemu （预计时间14天）
+
+前提条件：要求有操作系统的基础，基本理解RISC-V与OS相关的硬件特性，能够读懂和理解rCore tutorial的代码
+
 ### Lab0:了解写RUST写OS的相关综述信息
 #### 实验指导
  - [Lab0 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-0/guide/intro.html)
