@@ -1,7 +1,7 @@
 
 ## OS Tutorial Summer of Code 2020 （初稿）
 
-欢迎在校学生在2020年暑假参加鹏城实验室与清华大学举办的**OS Tutorial Summer of Code 2020**活动，本次活动分为两个阶段**rCore Labs Tutorial**和[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code) 。如有兴趣参加，请发个人简历给 yuchen AT tsinghua.edu.cn ，获得邀请后，将开始参与如下面所示的**rCore Labs Tutorial**活动。完成本次活动第一阶段（申请被同意～7月31日（预计））的同学如果通过review，将获得鹏城实验室资助到鹏城实验室进行为期一个月的第二阶段（8月1日～8月31日（预计））的OS实习，开展[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
+欢迎在校学生在2020年暑假参加鹏城实验室与清华大学举办的**OS Tutorial Summer of Code 2020**活动，本次活动分为两个阶段**rCore Labs Tutorial**和[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code) ,主要是对用Rust语言进行OS研发进行学习、交流与探索。如有兴趣参加，请发个人简历给 yuchen AT tsinghua.edu.cn ，获得邀请后，将开始参与如下面所示的**rCore Labs Tutorial**活动。完成本次活动第一阶段（申请被同意～7月31日（预计））的同学如果通过review，将获得鹏城实验室资助到鹏城实验室进行为期一个月的第二阶段（8月1日～8月31日（预计））的OS实习，开展[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
 
 ### 相关信息：
 - **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每日学习实践的过程记录在自己在github的公开repo上。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。
