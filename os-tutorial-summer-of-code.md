@@ -81,7 +81,7 @@
 
 ### Lab0:了解写RUST写OS的相关综述信息
 #### 实验指导
- - [Lab0 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-0/guide/intro.html)
+ - [Lab0 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-0/guide/intro.html)
 
 #### 其他阅读文档
 - [操作系统(RISC-V)清华在线课程,2020春季](https://next.xuetangx.com/course/thu08091002729/3175284?fromArray=search_result) 这是完整的一门课，不要求全部看完，请根据自己的需求选择。
@@ -95,7 +95,7 @@
 ### Lab1：boot与中断
 
 #### 实验指导
- - [Lab1 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-1/guide/intro.html)
+ - [Lab1 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-1/guide/intro.html)
 
 #### 其他阅读文档
 - https://github.com/chyyuu/ucore_os_lab/blob/riscv64-priv-1.10/docs/riscv-overview.md
@@ -104,21 +104,21 @@
 
 ### Lab2：物理内存管理
 #### 实验指导
- - [Lab2 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-2/guide/intro.html)
+ - [Lab2 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-2/guide/intro.html)
 
 ### Lab3：虚拟内存管理
 #### 实验指导
- - [Lab3 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-3/guide/intro.html)
+ - [Lab3 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-3/guide/intro.html)
 
 ### Lab4：内核线程&用户进程&调度
- - [Lab4 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-4/guide/intro.html)
+ - [Lab4 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-4/guide/intro.html)
 
 
 ### Lab5：块设备和文件系统
- - [Lab5 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-5/guide/intro.html)
+ - [Lab5 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-5/guide/intro.html)
 
 ### Lab6：加载执行文件形成用户进程
- - [Lab6 实验指导--rcore tutorial教程第三版](https://os20-rcore-tutorial.github.io/rCore-Tutorial-deploy/docs/lab-6/guide/intro.html)
+ - [Lab6 实验指导--rcore tutorial教程第三版](https://rcore-os.github.io/rCore-Tutorial-deploy/docs/lab-6/guide/intro.html)
 
 ### 通过要求
 - 通过阅读文档，代码，分析运行过程等能理解上面的Lab1-6的内容
