@@ -3,7 +3,7 @@
 
 欢迎在校学生在2020年暑假参加鹏城实验室与清华大学举办的**OS Tutorial Summer of Code 2020**活动（7月4日～8月31日），本次活动分为两个阶段**rCore Labs Tutorial**（7月4日～7月31日）和[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)（8月1日～8月31日） ,主要是对用**Rust语言进行OS研发进行学习、交流与探索**。
 
-如有兴趣参加，请发个人简历给 yuchen AT tsinghua.edu.cn ，获得邀请后，将开始参与如下面所示的**rCore Labs Tutorial**活动。完成本次活动第一阶段（7月4日～7月31日）的同学如果通过review，将获得鹏城实验室资助到鹏城实验室进行为期一个月的第二阶段（8月1日～8月31日）的OS实习，开展[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
+如有兴趣参加，请发个人简历给 yuchen AT tsinghua.edu.cn 并填写[调查问卷](http://wenjuan.tsinghua.edu.cn/s/RbEZRn/)，获得邀请后，将开始参与如下面所示的**rCore Labs Tutorial**活动。完成本次活动第一阶段（7月4日～7月31日）的同学如果通过review，将获得鹏城实验室资助到鹏城实验室进行为期一个月的第二阶段（8月1日～8月31日）的OS实习，开展[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)。
 
 ### 目标：
  **探索把现代系统语言Rust和灵活开放的系统结构RISC-V带入到操作系统的架构与设计的创新中来，思考未来的操作系统应该是什么样。**
