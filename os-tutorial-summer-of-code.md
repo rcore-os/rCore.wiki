@@ -45,11 +45,15 @@
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
 
-2. 编程：小练习题
+2. 自学：在线课程
+ - [Rust编程视频教程（基础）--令狐壹冲](https://www.bilibili.com/video/BV1xJ411B79h?from=search&seid=11418904650629340673)
+ - [Rust编程视频教程（进阶）--令狐壹冲](https://www.bilibili.com/video/BV1FJ411Y71o?from=search&seid=11418904650629340673)
+
+3. 编程：小练习题
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
  - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
 
-3. 编程：100行左右的中小练习题
+4. 编程：100行左右的中小练习题
 
 基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现15道以上的编程练习题
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
