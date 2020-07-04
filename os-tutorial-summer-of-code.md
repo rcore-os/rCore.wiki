@@ -13,7 +13,7 @@
 
 ### 相关信息：
 - **注意：** 提交申请+个人简历的截止时间是7月3日。本次实习分两个阶段，第一阶段以自学为主，第二阶段以实践为主。
-- **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每日学习实践的过程记录在自己在github的公开repo上。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。请参加实习的同学把记录每天的进展的git repo网址 更新到 https://github.com/rcore-os/rCore-Tutorial/issues/18 中。要求每位同学在自己的git repo中记录自己的进展，其他同学也可以参考学习。
+- **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每日学习实践的过程记录(Markdown格式)在自己在github的公开repo上。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。请参加实习的同学把记录每天的进展的git repo网址 更新到 https://github.com/rcore-os/rCore-Tutorial/issues/18 中。要求每位同学在自己的git repo中记录自己的进展，其他同学也可以参考学习。
 - **注意：** 第一阶段学习中的技术问题，建议基于github issues （比如都发到https://github.com/rcore-os/rCore-Tutorial/issues/ 上，建立自己的issue ）发出并讨论。
 - 如果已经掌握RUST编程，可以跳过step 0；如果已经掌握RISC-V，可以跳过step 1；如果没学过OS课，建议选择一门在线OS课程学习一下。
 - 如果不是学生，但有Rust基础且对用Rust开发OS感兴趣，也欢迎申请参加，只是无法去鹏城实验室本地实习，主要通过远程方式（github/电邮/微信）进行交流与合作。
@@ -32,7 +32,7 @@
 #### 7天内高效学习 Rust 建议：
 前提条件： 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
 
-1. 通过阅读和练习 [《 Rust by Example 》]([Introduction - Rust By Example](https://doc.rust-lang.org/rust-by-example/))  ，全面梳理一遍 Rust 语法。期间可参考书目：（《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（两天）
+1. 通过阅读和练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/))  ，全面梳理一遍 Rust 语法。期间可参考书目：（《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（两天）
 2. 重点阅读《Rust 编程之道》 （第三、四、五章，理解类型系统和所有权；第九章，理解错误处理； 第十三章，理解Unsafe Rust） （一天）
 3. 完成《Rust 编程之道》第十章的完整示例代码，掌握Cargo和模块系统。（一天）
 4. 尝试完成编程小练习。（三天）
