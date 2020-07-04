@@ -14,7 +14,7 @@
 ### 相关信息：
 - **注意：** 提交申请+个人简历的截止时间是7月3日。本次实习分两个阶段，第一阶段以自学为主，第二阶段以实践为主。
 - **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每日学习实践的过程记录(Markdown格式)放在github上自己的公开repo中。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。请参加实习的同学把记录每天的进展的git repo网址 更新到 https://github.com/rcore-os/rCore-Tutorial/issues/18 中。要求每位同学在自己的git repo中记录自己的进展，其他同学也可以参考学习。
-- **注意：** 第一阶段学习中的技术问题，建议基于github issues （比如都发到https://github.com/rcore-os/rCore-Tutorial/issues/ 上，建立自己的issue ）发出并讨论。
+- **注意：** 第一阶段学习中的技术问题，建议基于github issues （比如都发到https://github.com/rcore-os/rCore-Tutorial/issues/ 上，建立自己的issue ）发出并讨论。鼓励对于https://github.com/rcore-os/ 中，特别是 https://github.com/rcore-os/rCore-Tutorial/pulls 中提交 pull requests 的改进内容。
 - 如果已经掌握RUST编程，可以跳过step 0；如果已经掌握RISC-V，可以跳过step 1；如果没学过OS课，建议选择一门在线OS课程学习一下。但需要完成第一阶段实习要求的练习。
 - 如果不是学生，但有Rust基础且对用Rust开发OS感兴趣，也欢迎申请参加，只是无法去鹏城实验室本地实习，主要通过远程方式（github/电邮/微信）进行交流与合作。
 - [Rust语言在StackOverflow上连续第5次（2016--2020）获得“最受程序员喜爱的语言”评比第一名](https://stackoverflow.blog/2020/06/05/why-the-developers-who-use-rust-love-it-so-much/)
@@ -22,7 +22,7 @@
 
 ### 第一阶段考核成绩
 - 每日学习记录情况  (25%)
-- 在issues上的提问和回答问题情况 (25%)
+- 在issues上的提问和回答问题情况，Pull Request提交情况 (25%)
 - step 0 要求的编程代码的完成情况 (25%)
 - step 2 rcore tutorial的通过要求完成情况 (25%)
 
