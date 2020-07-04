@@ -19,6 +19,12 @@
 - [Rust语言在StackOverflow上连续第5次（2016--2020）获得“最受程序员喜爱的语言”评比第一名](https://stackoverflow.blog/2020/06/05/why-the-developers-who-use-rust-love-it-so-much/)
 - [RISC-V 基金会总部于2020年3月正式迁移至瑞士](https://riscv.org/risc-v-history/)
 
+### 第一阶段考核成绩
+- 每日学习记录情况  (25%)
+- 在issues上的提问和回答问题情况 (25%)
+- step 0 要求的编程代码的完成情况 (25%)
+- step 2 rcore tutorial的通过要求完成情况 (25%)
+
 ## 课程准备
 ### step 0 自学rust编程（大约7天）
 
@@ -129,7 +135,7 @@
 ### 通过要求
 - 通过阅读文档，代码，分析运行过程等能理解上面的Lab1-6的内容
 - 具备了能在Lab1-6的基础上完成类似Lab1-6内容的实际能力（比如实现一个OS课上讲过的页面置换算法，调度算法，中断处理例程等）
-- 提交学习完Lab1-6的学习报告（如果实现了类似Lab1-6的代码，可提交实现的新代码）。Review通过后，可进入第二阶段的[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)
+- 提交学习完Lab1-6的学习报告（如果实现了类似Lab1-6的新功能或改进的代码，可提交实现的新代码（如新的简单文件系统，新的页面置换算法,....）和实现总结报告）。Review通过后，可进入第二阶段的[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)
 
 ## 技术指导委员会
 - 陈向群 
