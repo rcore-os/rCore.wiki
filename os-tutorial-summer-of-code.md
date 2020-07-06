@@ -65,6 +65,7 @@
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
 
  - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的题目中的15道以上的题目。代码和README提交在自己在github的公开repo上。
+ - 如果不选择“笨办法系列”，可以选择类似Leecode的题目，用Rust实现，但需要在README中给出采用Rust语言和非Rust语言的代码。
 
 5. 通过基本要求
  - 基本掌握RUST编程，能理解下面的rCore tutorial中的文档和代码。
