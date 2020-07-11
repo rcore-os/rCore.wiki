@@ -153,7 +153,7 @@
     - 其他文件系统的实现和测试用例
     - 某种virtio device的driver(网卡，图形显示)和测试用例   
     - 在K210开发板或其他RISC-V开发板上porting rCore Tutorial labs
-    - ...
+    - 与老师协商后得到认可的选项
 
 ## 技术指导委员会
 - 陈向群 
