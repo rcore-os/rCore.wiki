@@ -28,7 +28,7 @@
 
 ### 交流时间安排
 - 第一次线上交流时间安排：16:00~17:00, 2020.07.12(星期天)，方式：腾讯会议（信息在微信群中公布）；要求参加学习的同学在7月12日上午10点前把rust学习相关的问题发在https://github.com/rcore-os/rCore-Tutorial/issues 上，填写[第一次调查问卷](https://wenjuan.tsinghua.edu.cn/s/jeyauu/)，便于助教和老师能够提前看到和做相关准备。
-  * 线上交流前请观看视频[王润基：RUST OS开发历程与心得体会](https://cloud.tsinghua.edu.cn/f/530d03a556394fc6882c/)
+
 
 ## 课程准备
 ### step 0 自学rust编程（大约7天）
