@@ -20,6 +20,9 @@
 - [Rust语言在StackOverflow上连续第5次（2016--2020）获得“最受程序员喜爱的语言”评比第一名](https://stackoverflow.blog/2020/06/05/why-the-developers-who-use-rust-love-it-so-much/)
 - [RISC-V 基金会总部于2020年3月正式迁移至瑞士](https://riscv.org/risc-v-history/)
 
+### 每日学习情况汇总
+- [OS Tutorial Summer of Code 2020 每日学习实践过程记录](https://github.com/rcore-os/rCore-Tutorial/issues/18) 
+
 ### 第一阶段考核成绩
 - 每日学习记录情况  (25%)
 - 在issues上的提问和回答问题情况，Pull Request提交情况 (25%)
