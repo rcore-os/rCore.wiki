@@ -188,6 +188,7 @@ https://meeting.tencent.com/s/Zb7kxCUAV9rc
 - 提交学习完Lab1-6的学习报告（如果实现了类似Lab1-6的新功能或改进的代码，可提交实现的新代码（如新的简单文件系统，新的页面置换算法,....）和实现总结报告）。Review通过后，可进入第二阶段的[zCore操作系统实践与研究](https://github.com/rcore-os/zCore/wiki/zcore-summer-of-code)
   * 具体选择项（至少选择一项，且都需要完成实现的学习报告）：
     - 根据lab1~6的各个小节和代码，自己一步一步手写代码重现整个实现过程，并提交各个阶段的code成果
+    - 理解lab1~6的各个小节和代码，完成[实验题一~六](https://rcore-os.github.io/rCore-Tutorial-deploy/)
     - 分析lab1~6的各个小节的相关内核模块的设计与实现的不足之处，给出自己的改进设计与实现和测试用例
     - SMP支持&某种同步互斥算法的实现和和测试用例
     - 新的调度算法和测试用例
