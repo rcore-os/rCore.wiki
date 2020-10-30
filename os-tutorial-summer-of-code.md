@@ -91,6 +91,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [RUST编程之道](https://item.jd.com/12479415.html)
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
+ - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
  - [Rust Language Cheat Sheet](https://cheats.rs/)
 2. 自学：在线课程/教程
  - [Rust编程视频教程（基础）--令狐壹冲](https://www.bilibili.com/video/BV1xJ411B79h?from=search&seid=11418904650629340673)
