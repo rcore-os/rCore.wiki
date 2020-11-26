@@ -94,8 +94,9 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
  - [Rust Language Cheat Sheet](https://cheats.rs/)
 2. 自学：在线课程/教程
- - [Rust编程视频教程（基础）--令狐壹冲](https://www.bilibili.com/video/BV1xJ411B79h?from=search&seid=11418904650629340673)
- - [Rust编程视频教程（进阶）--令狐壹冲](https://www.bilibili.com/video/BV1FJ411Y71o?from=search&seid=11418904650629340673)
+ - [英文：CS 110L: Safety in Systems Programming : spring 2020](https://reberhardt.com/cs110l/spring-2020/)
+ - [中文：Rust编程视频教程（基础）--令狐壹冲](https://www.bilibili.com/video/BV1xJ411B79h?from=search&seid=11418904650629340673)
+ - [中文：Rust编程视频教程（进阶）--令狐壹冲](https://www.bilibili.com/video/BV1FJ411Y71o?from=search&seid=11418904650629340673)
  - [Tour of Rust](https://tourofrust.com/)
 
 3. 编程：小练习题
