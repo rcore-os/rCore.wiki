@@ -121,8 +121,8 @@ https://meeting.tencent.com/s/olT41sDslEkE
    - [python3语言练习题实现](https://github.com/zedshaw/learn-python3-thw-code)
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
- - (进阶，可选)[Algorithm in Rust](https://github.com/TianyiShi2001/Algorithms):基于Rust语言的经典算法，你看看你能否自己做出来
- - (进阶，可选)[BOOK:Rust in Action](https://www.manning.com/books/rust-in-action):基于Rust语言的中小软件项目，你看看你能否自己做出来
+ - (进阶，可选）[Algorithm in Rust](https://github.com/TianyiShi2001/Algorithms): 基于Rust语言的经典算法，看看自己能否做出来
+ - (进阶，可选）[BOOK:Rust in Action](https://www.manning.com/books/rust-in-action): 基于Rust语言的中小软件项目，看看自己能否做出来
  
  - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的题目中的15道以上的题目。代码和README提交在自己在github的公开repo上。
  - 如果不选择“笨办法系列”，可以选择类似Leecode的题目，用Rust实现，但需要在README中给出题目的出处和相关描述信息，并给出采用Rust语言和非Rust语言的实现代码。
