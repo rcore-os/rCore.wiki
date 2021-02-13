@@ -99,6 +99,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
    - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
+
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
@@ -110,13 +111,19 @@ https://meeting.tencent.com/s/olT41sDslEkE
    - [bilibili镜像+中文字幕: CS 110L: Safety in Systems Programming : spring 2020](https://www.bilibili.com/video/BV1Ra411A7kN?from=search&seid=6146651326062502685)
 
 2.2 中级：如何用Rust写系统程序
-   - [中文课程和作业笔记](https://pxiaoer.blog/category/rust/cs110l/)
-   - [相关信息收集in github](https://github.com/xxg1413/CS110L)
-3. 编程：小练习题
- - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
- - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
+ - [中文课程和作业笔记](https://pxiaoer.blog/category/rust/cs110l/)
+ - [相关信息收集in github](https://github.com/xxg1413/CS110L)
 
-4. 编程：100行左右的中小练习题
+3. 自学：编程练习
+
+3.1 初级编程：小练习题
+
+ - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
+   - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
+ - [32 Rust Quizes](https://dtolnay.github.io/rust-quiz/1)
+   - 要求：小练习全部通过。
+
+3.2 中级编程：100行左右的中小练习题
 
 基于笨办法学C/python/ruby的书籍和例子，要求用rust语言重新实现15道以上的编程练习题
  - 参考[Learn C The Hard Way 中文版](https://docs.kilvn.com/lcthw-zh/)
@@ -127,15 +134,13 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - 参考[Learn Ruby The Hard Way 中文版](http://lrthw.github.io/)
    - [ruby语言练习题实现](https://github.com/lancelakey/lrthw)
  - (进阶，可选）[Algorithm in Rust](https://github.com/TianyiShi2001/Algorithms): 基于Rust语言的经典算法，看看自己能否做出来
- - (进阶，可选）[BOOK:Rust in Action](https://www.manning.com/books/rust-in-action): 基于Rust语言的中小软件项目，看看自己能否做出来
-   - [Rust in Action source code](https://github.com/rust-in-action/code)
-
  - 要求：用rust语言编写完成某本“笨办法学（选择一种你熟悉的编程语言）”书中描述的题目中的15道以上的题目。代码和README提交在自己在github的公开repo上。
  - 如果不选择“笨办法系列”，可以选择类似Leecode的题目，用Rust实现，但需要在README中给出题目的出处和相关描述信息，并给出采用Rust语言和非Rust语言的实现代码。
 
-5. 通过基本要求
+3.3 中高级编程：能阅读和编写上百行的程序
  - 基本掌握RUST编程，能理解下面的rCore tutorial中的文档和代码。
-
+ - (进阶，可选）[BOOK:Rust in Action](https://www.manning.com/books/rust-in-action): 基于Rust语言的中小软件项目，看看自己能否做出来
+   - [Rust in Action source code](https://github.com/rust-in-action/code)
 
 ### step 1 自学risc-v系统结构（大约7天）
 
