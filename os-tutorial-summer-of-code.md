@@ -94,6 +94,10 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
  - [Rust Language Cheat Sheet](https://cheats.rs/)
  - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
+ - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
+ - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
+   - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
+ 
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
