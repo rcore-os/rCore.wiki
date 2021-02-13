@@ -97,7 +97,8 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
  - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
    - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
- 
+ - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
+   - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
