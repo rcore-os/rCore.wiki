@@ -93,6 +93,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [深入浅出Rust](https://item.jd.com/12429296.html)
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
  - [Rust Language Cheat Sheet](https://cheats.rs/)
+ - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
