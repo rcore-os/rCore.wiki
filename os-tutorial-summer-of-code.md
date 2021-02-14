@@ -89,7 +89,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
 
 1.1 编程学习类
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
- - [通过例子学 Rust](https://rustwiki.org/zh-CN/rust-by-example/)
+ - [通过例子学 Rust](https://rust-by-example.budshome.com/)
  - [RUST编程之道](https://item.jd.com/12479415.html)
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
