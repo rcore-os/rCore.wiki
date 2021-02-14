@@ -92,13 +92,14 @@ https://meeting.tencent.com/s/olT41sDslEkE
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
- - [Rust Language Cheat Sheet](https://cheats.rs/)
- - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
- - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
- - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
-   - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
+ - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
+   - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
+ - [Rust Language Cheat Sheet](https://cheats.rs/)
+ - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
+ - [Rust学习资源](https://zhuanlan.zhihu.com/p/273653469)
+ - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
 
 2. 自学：在线课程/教程
 
