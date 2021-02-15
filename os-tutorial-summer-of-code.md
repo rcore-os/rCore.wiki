@@ -87,7 +87,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
 #### 自学材料和练习要求: 
 1. 自学：阅读书籍
 
-1.1 编程学习类
+1.1 编程学习类书籍/文档
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
  - [通过例子学 Rust](https://rust-by-example.budshome.com/)
  - [RUST编程之道](https://item.jd.com/12479415.html)
@@ -96,6 +96,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
+ - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
  - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
