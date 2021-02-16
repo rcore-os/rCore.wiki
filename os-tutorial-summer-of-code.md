@@ -99,7 +99,8 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
- - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
+- [cargo book 中文](http://llever.com/cargo-book-zh/) 
+- [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
    - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
  - [Rust Language Cheat Sheet](https://cheats.rs/)
  - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
