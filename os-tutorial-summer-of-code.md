@@ -94,6 +94,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
+ - [Rust 的绅士(温柔)介绍](http://llever.com/gentle-intro/1-basics.zh.html)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
