@@ -103,10 +103,12 @@ https://meeting.tencent.com/s/olT41sDslEkE
 - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
    - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
  - [Rust Language Cheat Sheet](https://cheats.rs/)
+ - [Rust Compiler Error Index(编译错误的详细描述和修改提示)](https://doc.rust-lang.org/error-index.html)
  - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
  - [Rust学习资源](https://zhuanlan.zhihu.com/p/273653469)
  - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
  - [awesome-rust：About A curated list of Rust code and resources.](https://github.com/rustcc/awesome-rust)
+
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
@@ -130,6 +132,8 @@ https://meeting.tencent.com/s/olT41sDslEkE
    - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
  - [32 Rust Quizes](https://dtolnay.github.io/rust-quiz/1)
    - 要求：小练习全部通过。
+ - [exercisms.io 快速练习(88+道题目的中文详细描述)](http://llever.com/exercism-rust-zh/index.html)
+   - [exercism.io官方站点](https://exercism.io/)
 
 3.2 中级编程：100行左右的中小练习题
 
