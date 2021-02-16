@@ -133,6 +133,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [32 Rust Quizes](https://dtolnay.github.io/rust-quiz/1)
    - 要求：小练习全部通过。
  - [exercisms.io 快速练习(88+道题目的中文详细描述)](http://llever.com/exercism-rust-zh/index.html)
+   - 要求：大部分练习会做或能读懂。
    - [exercism.io官方站点](https://exercism.io/)
 
 3.2 中级编程：100行左右的中小练习题
