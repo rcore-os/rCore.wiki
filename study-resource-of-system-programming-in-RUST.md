@@ -27,14 +27,14 @@
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
-- [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
-- [cargo book 中文](http://llever.com/cargo-book-zh/) 
-- [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
+- [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) ：各种常用编程模式的代码片段
+- [cargo book 中文](http://llever.com/cargo-book-zh/) ：各种小应用（与系统类访问相关）的参考实现
+- [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)：Rust的语言描述
    - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
- - [Rust Language Cheat Sheet](https://cheats.rs/)
- - [Rust Compiler Error Index(编译错误的详细描述和修改提示)](https://doc.rust-lang.org/error-index.html)
- - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)
- - [Rust学习资源](https://zhuanlan.zhihu.com/p/273653469)
+ - [Rust Language Cheat Sheet](https://cheats.rs/)：Rust语言特性的快速查找
+ - [Rust Compiler Error Index](https://doc.rust-lang.org/error-index.html)：rustc编译错误的详细描述和修改提示
+ - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)：相关学习资料汇总（英文）
+ - [Rust学习资源](https://zhuanlan.zhihu.com/p/273653469)：相关学习资料汇总（中文）
  - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
  - [awesome-rust：About A curated list of Rust code and resources.](https://github.com/rustcc/awesome-rust)
 
