@@ -27,6 +27,7 @@
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
+- [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
 - [cargo book 中文](http://llever.com/cargo-book-zh/) 
 - [Rust Reference中文版](https://minstrel1977.gitee.io/rust-reference/)
    - [Rust Reference-eng](https://doc.rust-lang.org/stable/reference/)
