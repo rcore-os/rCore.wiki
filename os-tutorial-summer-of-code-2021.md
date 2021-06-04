@@ -1,5 +1,5 @@
 
-## OS Tutorial Summer of Code 2021
+## OS Tutorial Summer of Code 2021第一阶段
 
 欢迎在校学生在2021年暑假参加启元实验室、清华大学和CSDN等共同举办的**OS Tutorial Summer of Code 2021**活动（7月1日～8月31日），本次活动分为两个阶段**rCore/zCore Labs Tutorial**（7月1日～7月31日）和[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)（8月1日～8月31日） ,主要是对用**Rust语言进行OS研发开展学习、交流与探索**。
 
@@ -20,7 +20,7 @@
 
 - 如果已经掌握RUST编程，可以跳过step 0；如果已经掌握RISC-V，可以跳过step 1；如果没学过OS课，建议选择一门在线OS课程学习一下。但需要完成第一阶段实习要求的练习。
 
-- 如果不是学生，但有Rust基础且对用Rust开发OS感兴趣，也欢迎申请参加，只是无法去鹏城实验室本地实习，主要通过远程方式（github/电邮/微信）进行交流与合作。
+- 如果不是学生，但有Rust基础且对用Rust开发OS感兴趣，也欢迎申请参加，只是无法去启元实验室本地实习，主要通过远程方式（github/电邮/微信）进行交流与合作。
 
 ### 第一阶段活动安排
 
