@@ -98,6 +98,8 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - [Rust 的绅士(温柔)介绍](http://llever.com/gentle-intro/1-basics.zh.html)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
+ - [Programming Rust](https://www.oreilly.com/library/view/programming-rust/9781491927274/) 在讲解中与python, C/C++等进行了对比，对理解Rust的ownership,生命周期等有帮助
+   - [中文版：Rust程序设计](https://www.ituring.com.cn/book/2101)
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
@@ -171,6 +173,7 @@ https://meeting.tencent.com/s/olT41sDslEkE
  - 自学[RIS-V特权指令级规范](https://riscv.org/specifications/privileged-isa/) 重点是与OS相关的特权硬件访问的内容
  - [计算机组成与设计：RISC-V 教材](https://item.jd.com/12887758.html) 这是完整的课程教材，不要求全部看完，请根据自己的需求选择。
  - [计算机组成与设计：RISC-V 浙大在线课程](http://www.icourse163.org/course/ZJU-1452997167) 这是完整的一门课，不要求全部看完，请根据自己的需求选择。
+ - [开发一个RISC-V上的操作系统在线课程](https://www.bilibili.com/video/BV1Q5411w7z5?from=search&seid=13099150746000866207)
 
 2. 其他参考学习信息
  - [Berkeley CS61C: Great Ideas in Computer Architecture (Machine Structures)](http://www-inst.eecs.berkeley.edu/~cs61c/sp18/)
