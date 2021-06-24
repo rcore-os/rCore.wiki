@@ -2,24 +2,24 @@
 
 相关信息
 
-- **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每日学习实践的过程记录在自己在github的公开repo上。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。
-- **注意：** 到北京启元实验室进行第二阶段为期两周的OS实习的同学要求提供健康证明。北京启元实验室负责报销第二阶段OS实习的来回车票，食宿费，提供每天100元～300不等（基于学生学历和实习过程）的第二阶段OS实习劳务费（两周最多14天，按天计，直接发到学生卡上）。无法到北京启元实验室进行第二阶段OS实习的同学可以申请远程实习。
+- **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每周学习实践的过程记录在自己在github的公开repo上。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)。
+- **注意：** 到北京启元实验室进行第二阶段为期两周的OS实习的同学要求提供健康证明，家长知情确认函，并签署安全责任协议书。北京启元实验室负责报销第二阶段OS实习的来回车票，提供食宿，提供每天100元～300不等（基于学生学历和实习过程）的第二阶段OS实习劳务费（两周最多14天，按天计，直接发到学生卡上）。无法到北京启元实验室进行第二阶段OS实习的同学可以申请远程实习。
 
 ## 人员安排
 
-通过第一阶段[rCore Labs Tutorial](https://github.com/rcore-os/rCore/wiki/os-tutorial-summer-of-code)学习的的review的同学将获得北京启元实验室资助，到北京启元实验室实验室进行第二阶段的zCore操作系统研发。
+通过第一阶段[rCore Labs Tutorial-2021](https://github.com/rcore-os/rCore/wiki/os-tutorial-summer-of-code-2021)学习的的review的同学将获得北京启元实验室资助，到北京启元实验室进行第二阶段的zCore操作系统学研实践。
 
 ## 时间安排（会微调） 
 
-时间 8月1日-- 8月31日
+时间 8月2日-- 8月13日
 
 ## 第二阶段OS实习日程安排
 
-###  8月1日 -- 8月14日：线上
+###  8月2日 -- 8月13日：线下
 
 继续线上进行zCore OS的实践。
 
-### 8月15日 -- 8月31日：线下
+### 8月14日 -- 8月31日：线上
 
 
 
@@ -36,11 +36,11 @@
 
 
 
-## 技术交流与报告
+## 技术交流与报告 （具体内容会调整）
 
 #### 开场和选题介绍
 
-@向勇 @王润基 
+@向勇 
 
 与同学交流选题 
 
@@ -61,7 +61,7 @@
 * async Rust 原理和设计模式 
 * Rust 工程项目实践经验
 
-#### K510和 哪吒 CPU介绍
+#### 哪吒 CPU介绍
 
 @吴一凡
 
@@ -89,7 +89,7 @@
 * Fuchsia 和 Zircon 整体结构 
 * Zircon 内核对象简介 
 * zCore 中内核对象和系统调用的设计模式 
-* 实例分析
+* 对Linux和Zircon系统调用支持的实例分析
 
 #### zCore 虚拟化
 
@@ -99,22 +99,15 @@
 
 * RVM 与 zCore Hypervisor 
 
-#### zCore 应用开发
+#### zCore 异步调度
 
 @肖络元
 
 主要内容：
 
-* zCore程序开发：SDK及编译器等工具的下载和部署
-* zCore程序开发：程序CAT的开发、编译、运行
-* zCore程序开发：ZBI系统启动镜像的修改
-* zCore程序开发：程序hello_world及其静态库和动态库的开发、编译、运行
-* zCore驱动开发：驱动模块放入Fuchsia编译系统中
-* zCore驱动开发：启动时驱动的加载过程
+* 基于协程的异步调度机制 
 
-
-
-
+#### 
 
 ## zCore实践与扩展内容
 
@@ -212,7 +205,68 @@
    - https://github.com/rcore-os/rCore （rCore 仓库）
    
 
+### zCore 异步调度机制
 
+1. 项目标题：zCore异步调度机制
+2. 项目描述：在zCore中改进优化当前的异步调度机制，在驱动层，内核层和应用层实现一致的协程调度。
+3. 项目难度：中
+4. 项目社区导师：王润基
+5. 导师联系方式：wangrunji0408 AT 163.com
+6. 项目产出要求：
+   - 能够在 zCore 实现异步协程机制
+   - 要求补充代码文档和必要的单元测试
+7. 项目技术要求：
+   - 熟悉 Rust 语言
+   - 熟悉 IO-Uring机制
+8. 相关的开源软件仓库列表：
+   - https://github.com/rcore-os/zCore （zCore 仓库）
+
+
+### zCore 内核级std crates支持
+
+1. 项目标题：zCore 内核级std lib支持
+2. 项目描述：把std crates运行在zCore的内核态。
+3. 项目难度：中
+4. 项目社区导师：：张译仁
+5. 导师联系方式：zyr@tsinghua.edu.cn
+6. 项目产出要求：
+   - 能够让std crates在 zCore 的内核态正常运行
+   - 要求补充代码文档和必要的单元测试
+7. 项目技术要求：
+   - 熟悉 Rust 语言
+8. 相关的开源软件仓库列表：
+   - https://github.com/rcore-os/zCore （zCore 仓库）
+
+
+### zCore 的libos支持
+
+1. 项目标题：zCore 的libos支持
+2. 项目描述：zCore运行在用户态
+3. 项目难度：中
+4. 项目社区导师：：张译仁
+5. 导师联系方式：zyr@tsinghua.edu.cn
+6. 项目产出要求：
+   - 参考user-mode linux的实现方式实现zCore在用户态以linux app方式运行
+   - 要求补充代码文档和必要的单元测试
+7. 项目技术要求：
+   - 熟悉 Rust 语言
+8. 相关的开源软件仓库列表：
+   - https://github.com/rcore-os/zCore （zCore 仓库）
+   
+### zCore 的usr-mode interrupt支持   
+
+1. 项目标题：zCore 的usr-mode interrupt支持
+2. 项目描述：zCore支持在用户态响应中断
+3. 项目难度：中
+4. 项目社区导师：：张译仁
+5. 导师联系方式：zyr@tsinghua.edu.cn
+6. 项目产出要求：
+   - 参考RISC-V的N Spec（用户态中断规范），在有N Spec的RISC-V（模拟器或FPGA）上让zCore实现在用户态响应中断的支持
+   - 要求补充代码文档和必要的单元测试
+7. 项目技术要求：
+   - 熟悉 Rust 语言
+8. 相关的开源软件仓库列表：
+   - https://github.com/rcore-os/zCore （zCore 仓库）
 
 ## 实验任务分组 
 

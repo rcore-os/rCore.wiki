@@ -1,9 +1,9 @@
 
 ## OS Tutorial Summer of Code 2021第一阶段
 
-欢迎在校学生在2021年暑假参加启元实验室、清华大学和CSDN等共同举办的**OS Tutorial Summer of Code 2021**活动（7月1日～8月31日），本次活动分为两个阶段**rCore/zCore Labs Tutorial**（7月1日～7月31日）和[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)（8月1日～8月31日） ,主要是对用**Rust语言进行OS研发开展学习、交流与探索**。
+欢迎在校学生在2021年暑假参加启元实验室、清华大学和CSDN等共同举办的**OS Tutorial Summer of Code 2021**活动（7月1日～8月31日），本次活动分为三个阶段：线上自学**rCore/zCore Labs Tutorial**（7月1日～7月25日）和线下线上实践[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)（8月2日～8月13日 和 8月14日～8月31日） ,主要是对用**Rust语言进行OS研发开展学习、交流与探索**。
 
-如有兴趣参加，请在2021年6月25日前发个人简历给 yuchen AT tsinghua.edu.cn 并填写[调查问卷](http://wenjuan.tsinghua.edu.cn/s/RbEZRn/)，获得邀请后，将开始参与如下面所示的**rCore/zCore Labs Tutorial**活动。完成本次活动第一阶段（7月1日～7月31日）的同学如果通过review，将获得启元实验室资助到启元实验室进行为期两周的第二阶段（8月16日～8月31日）的OS实习，开展[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)。
+如有兴趣参加，请在2021年7月1日前发个人简历给 yuchen AT tsinghua.edu.cn 并填写[调查问卷](http://wenjuan.tsinghua.edu.cn/s/RbEZRn/)，获得邀请后，将开始参与如下面所示的**rCore/zCore Labs Tutorial**活动。完成本次活动第一阶段（7月1日～7月25日）的同学如果通过review，将在7月28日前获得启元实验室资助到启元实验室进行为期两周的第二阶段（8月2日～8月13日）的OS实习，开展[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)。第三阶段（8月14日～8月31日）以远程在线方式继续参加。夏令营结束后，部分表现突出的同学将获得夏令营优秀证书。鼓励同学继续以开源社区的方式参与rCore/zCore相关的活动。
 
 ### 目标：
  **探索把现代系统语言Rust和灵活开放的系统结构RISC-V带入到操作系统的架构与设计的创新中来，思考未来的操作系统应该是什么样。**
@@ -12,7 +12,7 @@
  **希望本活动的组织，能为操作系统爱好者提供一个活跃的开源社区环境，为对Rust、RISC-V和操作系统感兴趣的人士营造一个平等的学习与交流空间，吸引更多对操作系统感兴趣的人士参与。**
 
 ### 相关信息：
-- **注意：** 提交申请+个人简历的截止时间是6月25日。本次实习分两个阶段，第一阶段以自学为主，第二阶段以实践为主。
+- **注意：** 提交申请+个人简历的截止时间是7月1日。本次实习分三个阶段，第一阶段（7月1日～7月25日）以线上自学为主；第二阶段（8月2日～8月13日）以线下实践为主；第三阶段（8月14日～8月31日）以线上实践为主；
 
 - **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每周学习实践的过程记录(Markdown格式)放在github上自己的公开repo中。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)和[2020年OS夏令营同学的每日学习情况汇总](https://github.com/rcore-os/rCore-Tutorial/issues/18) 。请参加实习的同学把记录每天的进展的git repo网址 更新到 https://github.com/rcore-os/rCore-Tutorial/issues/18 中。要求每位同学在自己的git repo中记录自己的每周进展，其他同学也可以参考学习。
 
@@ -168,6 +168,7 @@
 - 陈向群 
 - 吴庆波
 - 张汉东
+- 赵霞
 - 向勇  
 - 陈渝
 
