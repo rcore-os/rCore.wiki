@@ -3,7 +3,7 @@
 
 欢迎在校学生在2021年暑假参加启元实验室、清华大学和CSDN等共同举办的**OS Tutorial Summer of Code 2021**活动（7月1日～8月31日），本次活动分为三个阶段：线上自学**rCore/zCore Labs Tutorial**（7月1日～7月25日）和线下线上实践[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)（8月2日～8月13日 和 8月14日～8月31日） ,主要是对用**Rust语言进行OS研发开展学习、交流与探索**。
 
-如有兴趣参加，请在2021年7月1日前发个人简历给 yuchen AT tsinghua.edu.cn 并填写[调查问卷](http://wenjuan.tsinghua.edu.cn/s/RbEZRn/)，获得邀请后，将开始参与如下面所示的**rCore/zCore Labs Tutorial**活动。完成本次活动第一阶段（7月1日～7月25日）的同学如果通过review，将在7月28日前获得启元实验室资助到启元实验室进行为期两周的第二阶段（8月2日～8月13日）的OS实习，开展[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)。第三阶段（8月14日～8月31日）以远程在线方式继续参加。夏令营结束后，部分表现突出的同学将获得夏令营优秀证书。鼓励同学继续以开源社区的方式参与rCore/zCore相关的活动。
+如有兴趣参加，请在2021年7月1日前上传个人简历到[清华云盘](https://cloud.tsinghua.edu.cn/u/d/486dc66fc8054e878b51/)，并填写[调查问卷](http://oscourse2019.mikecrm.com/vzZqxgM)，获得邀请后，将开始参与如下面所示的**rCore/zCore Labs Tutorial**活动。完成本次活动第一阶段（7月1日～7月25日）的同学如果通过review，将在7月28日前获得启元实验室资助到启元实验室进行为期两周的第二阶段（8月2日～8月13日）的OS实习，开展[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)。第三阶段（8月14日～8月31日）以远程在线方式继续参加。夏令营结束后，部分表现突出的同学将获得夏令营优秀证书。鼓励同学继续以开源社区的方式参与rCore/zCore相关的活动。
 
 ### 目标：
  **探索把现代系统语言Rust和灵活开放的系统结构RISC-V带入到操作系统的架构与设计的创新中来，思考未来的操作系统应该是什么样。**
