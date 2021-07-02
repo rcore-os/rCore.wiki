@@ -40,7 +40,7 @@
 前提条件： 要求有基本数据结构，算法基础，相对了解或熟悉C语言等编程.
 
 ###### 大致安排
-1. 通过阅读和练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/))  ，全面梳理一遍 Rust 语法。期间可参考书目：（《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（两天）
+1. 通过阅读和练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/))  ，全面梳理一遍 Rust 语法。期间可参考书目：（《Programming Rust》(有中文版)、《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（两天）
 2. 重点阅读《Rust 编程之道》 （第三、四、五章，理解类型系统和所有权；第九章，理解错误处理； 第十三章，理解Unsafe Rust） （一天）
 3. 完成《Rust 编程之道》第十章的完整示例代码，掌握Cargo和模块系统。（一天）
 4. 尝试完成编程小练习。（三天）
