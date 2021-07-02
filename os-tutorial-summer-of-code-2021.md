@@ -86,7 +86,7 @@
    - [bilibili镜像+中文字幕: CS 110L: Safety in Systems Programming : spring 2020](https://www.bilibili.com/video/BV1Ra411A7kN?from=search&seid=6146651326062502685)
 
 2.2 中级：如何用Rust写系统程序
- - [中文课程和作业笔记](https://pxiaoer.blog/category/rust/cs110l/)
+ - [中文课程和作业笔记 from stanford](https://pxiaoer.blog/category/rust/cs110l/)
  - [相关信息收集in github](https://github.com/xxg1413/CS110L)
 
 3. 自学：编程练习
