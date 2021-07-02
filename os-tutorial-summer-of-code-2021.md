@@ -151,9 +151,9 @@
 有余力的同学可以进一步了解[zCore操作系统](https://gitee.com/rcore-os/zCore)
 
 ### 通过要求
-- 通过阅读文档，代码，分析运行过程等能理解上面的Lab1-8的内容
-- 具备了能在Lab1-8的基础上完成类似Lab1-8内容的实际能力（比如实现一个OS课上讲过的页面置换算法，调度算法，中断处理例程等）
-- 提交学习完Lab1-8的学习报告（如果实现了类似Lab1-8的新功能或改进的代码，可提交实现的新代码（如新的简单文件系统，新的页面置换算法,....）和实现总结报告）。Review通过后，可进入第二阶段的[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)
+- 通过阅读[rCore Tutorial v3的实验指导内容](https://gitee.com/rcore-os/rCore-Tutorial-Book-v3)文档，代码，分析运行过程等能理解上面的Lab1-8的内容
+- 具备了能在[rCore Tutorial v3的实验指导内容](https://gitee.com/rcore-os/rCore-Tutorial-Book-v3)的基础上完成类似Lab1-8内容的实际能力（比如实现一个OS课上讲过的页面置换算法，调度算法，中断处理例程等）
+- 提交学习完[rCore Tutorial v3的实验指导内容](https://gitee.com/rcore-os/rCore-Tutorial-Book-v3)的学习报告（如果实现了类似Lab1-8的新功能或改进的代码，可提交实现的新代码（如新的简单文件系统，新的页面置换算法,....）和实现总结报告）。Review通过后，可进入第二阶段的[zCore操作系统实践与拓展-2021](https://github.com/rcore-os/rCore/wiki/zcore-summer-of-code-2021)
   * 具体选择项（至少选择一项，且都需要完成实现的学习报告）：
     - 根据lab1-8的各个小节和代码，自己一步一步手写代码重现整个实现过程，并提交各个阶段的code成果
     - 理解lab1-8的各个小节和代码，完成[实验题一~六](https://rcore-os.github.io/rCore-Tutorial-deploy/)
