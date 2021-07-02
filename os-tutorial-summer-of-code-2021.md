@@ -51,6 +51,7 @@
 
 1.1 编程学习类书籍/文档
  - [Learn X in Y minutes Where X=Rust](https://learnxinyminutes.com/docs/rust/)
+ - [Programming Rust 中文版](https://item.jd.com/12971660.html)
  - [Rust 程序设计语言 简体中文版](https://kaisery.github.io/trpl-zh-cn/) 
  - [通过例子学 Rust](https://rust-by-example.budshome.com/)
  - [RUST编程之道](https://item.jd.com/12479415.html)
