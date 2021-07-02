@@ -12,6 +12,8 @@
  **希望本活动的组织，能为操作系统爱好者提供一个活跃的开源社区环境，为对Rust、RISC-V和操作系统感兴趣的人士营造一个平等的学习与交流空间，吸引更多对操作系统感兴趣的人士参与。**
 
 ### 相关信息：
+- [参加2020 OS夏令营学生的blog](https://rcore-os.github.io/blog/)，鼓励参加2021 OS夏令营的同学把自己在学习过程中的感悟/收获等写成blog，生成pr，并提交到 https://github.com/rcore-os/blog 上，让更多人看到你的进步！
+
 - **注意：** 提交申请+个人简历的截止时间是7月1日。本次实习分三个阶段，第一阶段（7月1日～7月25日）以线上自学为主；第二阶段（8月2日～8月13日）以线下实践为主；第三阶段（8月14日～8月31日）以线上实践为主；
 
 - **注意：** 为及时了解和指导同学的学习和实践情况并推动学生相互帮助，本次活动要求学生把每周学习实践的过程记录(Markdown格式)放在github上自己的公开repo中。可参见[每日学习实践的具体例子](https://github.com/GCYYfun/DailySchedule)和[2020年OS夏令营同学的每日学习情况汇总](https://github.com/rcore-os/rCore-Tutorial/issues/18) 。请参加实习的同学把记录每天的进展的git repo网址 更新到 https://github.com/rcore-os/rCore-Tutorial/issues/18 中。要求每位同学在自己的git repo中记录自己的每周进展，其他同学也可以参考学习。
