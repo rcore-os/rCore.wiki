@@ -37,8 +37,8 @@
  - [Rust Learning 各种信息汇总](https://github.com/ctjhoa/rust-learning)：相关学习资料汇总（英文）
  - [Rust学习资源](https://zhuanlan.zhihu.com/p/273653469)：相关学习资料汇总（中文）
  - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
- - [awesome-rust：About A curated list of Rust code and resources.](https://github.com/rustcc/awesome-rust)
-
+ - [awesome-rust：About A curated list of Rust code and resources. in rustcc](https://github.com/rustcc/awesome-rust)
+ - [Awesome Rust in rust-unoffical](https://github.com/rust-unofficial/awesome-rust)
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
