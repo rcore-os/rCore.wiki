@@ -61,6 +61,7 @@
  - [Rust 的绅士(温柔)介绍](http://llever.com/gentle-intro/1-basics.zh.html)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
+ - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
