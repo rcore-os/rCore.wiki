@@ -24,6 +24,7 @@
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
  - [Programming Rust](https://www.oreilly.com/library/view/programming-rust/9781491927274/) 在讲解中与python, C/C++等进行了对比，对理解Rust的ownership,生命周期等有帮助
    - [中文版：Rust程序设计](https://www.ituring.com.cn/book/2101)
+ - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
