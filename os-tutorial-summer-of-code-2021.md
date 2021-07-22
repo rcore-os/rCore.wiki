@@ -63,6 +63,8 @@
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
  - [A Guide to Porting C/C++ to Rust](https://locka99.gitbooks.io/a-guide-to-porting-c-to-rust/content/)
  - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
+ - [HARD: The Rustonomicon ](https://doc.rust-lang.org/nomicon/)
+   - [难: The Rustonomicon 中文版：Rust 高级编程](https://learnku.com/docs/nomicon/2018) 
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
 
 1.2 参考和汇总类
