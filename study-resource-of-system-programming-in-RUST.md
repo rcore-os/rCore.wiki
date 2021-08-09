@@ -30,6 +30,9 @@
    - [难: The Rustonomicon 中文版：Rust 高级编程](https://learnku.com/docs/nomicon/2018) 
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
  - [难: Learn Rust With Entirely Too Many Linked Lists](https://rust-unofficial.github.io/too-many-lists/)
+   - [《Learn Rust With Entirely Too Many Linked Lists》的学习源码](https://github.com/anonymousGiga/Rust-link-list)
+   - [视频地址](https://www.bilibili.com/video/BV1eb4y1Q7FA)
+ - [Things you can’t do in Rust (and what to do instead)](https://blog.logrocket.com/what-you-cant-do-in-rust-and-what-to-do-instead/)
 
 1.2 参考和汇总类
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) ：各种常用编程模式的代码片段
