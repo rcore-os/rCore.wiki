@@ -29,6 +29,7 @@
  - [HARD: The Rustonomicon ](https://doc.rust-lang.org/nomicon/)
    - [难: The Rustonomicon 中文版：Rust 高级编程](https://learnku.com/docs/nomicon/2018) 
  - [Rust相关书籍信息大全](https://github.com/sger/RustBooks)
+ - [难: Learn Rust With Entirely Too Many Linked Lists](https://rust-unofficial.github.io/too-many-lists/)
 
 1.2 参考和汇总类
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) ：各种常用编程模式的代码片段
