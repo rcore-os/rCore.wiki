@@ -33,7 +33,8 @@
    - [《Learn Rust With Entirely Too Many Linked Lists》的学习源码](https://github.com/anonymousGiga/Rust-link-list)
    - [视频地址](https://www.bilibili.com/video/BV1eb4y1Q7FA)
  - [Things you can’t do in Rust (and what to do instead)](https://blog.logrocket.com/what-you-cant-do-in-rust-and-what-to-do-instead/)
-
+ - [24 days from node.js to Rust](https://vino.dev/blog/node-to-rust-day-1-rustup/)
+ - [Rust语言圣经(Rust教程 Rust Course)](https://course.rs/)
 1.2 参考和汇总类
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) ：各种常用编程模式的代码片段
 - [cargo book 中文](http://llever.com/cargo-book-zh/) ：各种小应用（与系统类访问相关）的参考实现
@@ -46,6 +47,7 @@
  - [Rust 语言术语中英文对照表](https://github.com/rust-lang-cn/english-chinese-glossary-of-rust/blob/master/rust-glossary.md)
  - [awesome-rust：About A curated list of Rust code and resources. in rustcc](https://github.com/rustcc/awesome-rust)
  - [Awesome Rust in rust-unoffical](https://github.com/rust-unofficial/awesome-rust)
+
 2. 自学：在线课程/教程
 
 2.1 初级：学习Rust语言
