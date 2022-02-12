@@ -35,6 +35,9 @@
  - [Things you can’t do in Rust (and what to do instead)](https://blog.logrocket.com/what-you-cant-do-in-rust-and-what-to-do-instead/)
  - [24 days from node.js to Rust](https://vino.dev/blog/node-to-rust-day-1-rustup/)
  - [Rust语言圣经(Rust教程 Rust Course)](https://course.rs/)
+ - [Command Line Rust](https://www.oreilly.com/library/view/command-line-rust/9781098109424/)
+   -[source code](https://github.com/kyclark/command-line-rust)
+
 1.2 参考和汇总类
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) ：各种常用编程模式的代码片段
 - [cargo book 中文](http://llever.com/cargo-book-zh/) ：各种小应用（与系统类访问相关）的参考实现
