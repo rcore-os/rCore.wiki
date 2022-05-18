@@ -19,6 +19,8 @@
    - [《Rust编程之道》随书源码](https://ruststudy.github.io/tao_of_rust_docs/tao_of_rust/)
  - [深入浅出Rust](https://item.jd.com/12429296.html)
  - [easy rust: simple textbook](https://github.com/Dhghomon/easy_rust)
+   - [easy rust 中文版](https://kumakichi.github.io/easy_rust_chs/)
+   - [easy rust 中文字幕教学视频](https://www.youtube.com/playlist?list=PLfllocyHVgsRwLkTAhG0E-2QxCf-ozBkk) 
  - [Rust 的绅士(温柔)介绍](http://llever.com/gentle-intro/1-basics.zh.html)
  - [Rust Cookbook 中文版](https://rust-cookbook.budshome.com/intro.html#rust-cookbook-%E4%B8%AD%E6%96%87%E7%89%88)
    - [Rust Cookbook-eng](https://rust-lang-nursery.github.io/rust-cookbook/intro.html)
@@ -35,6 +37,7 @@
  - [Things you can’t do in Rust (and what to do instead)](https://blog.logrocket.com/what-you-cant-do-in-rust-and-what-to-do-instead/)
  - [24 days from node.js to Rust](https://vino.dev/blog/node-to-rust-day-1-rustup/)
  - [Rust语言圣经(Rust教程 Rust Course)](https://course.rs/)
+   - [Rust语言圣经配套练习](https://practice.rs/) 
  - [Command Line Rust](https://www.oreilly.com/library/view/command-line-rust/9781098109424/)
    - [书籍源码 source code](https://github.com/kyclark/command-line-rust)
 
