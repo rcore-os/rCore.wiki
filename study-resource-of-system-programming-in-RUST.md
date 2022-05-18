@@ -3,10 +3,27 @@
 #### 7~21天内高效学习 Rust 建议：
 前提条件： 要求有基本数据结构，算法基础，相对了解或熟悉C/C++/Java等编程.
 
-1. 通过阅读和练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/)) 等，全面梳理一遍 Rust 语法。期间可参考书目：（《Programming Rust》、《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（2~6天）
+##### 学习方案一
+
+1. 通过阅读并练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/)) 等，全面梳理一遍 Rust 语法。期间可参考书目：（《Programming Rust》、《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（2~6天）
 2. 重点阅读《Rust 编程之道》 （第三、四、五章，理解类型系统和所有权；第九章，理解错误处理； 第十三章，理解Unsafe Rust） （1~3天）
 3. 完成《Rust 编程之道》第十章的完整示例代码，掌握Cargo和模块系统。（1~3天）
 4. 尝试完成编程小练习和中等规模练习，在实践中反复学习。（3~9天）
+
+##### 学习方案二
+1. 阅读并学习[Rust语言圣经(Rust教程 Rust Course)](https://course.rs/)
+2. 完成配套练习[Rust语言圣经配套练习](https://practice.rs/) 
+3. 完成编程小练习[Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
+
+##### 学习方案三
+1. 阅读并学习[easy rust 中文版](https://kumakichi.github.io/easy_rust_chs/)，观看配套视频 [easy rust 中文字幕教学视频](https://www.youtube.com/playlist?list=PLfllocyHVgsRwLkTAhG0E-2QxCf-ozBkk) 
+2. 完成编程小练习[Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
+
+##### 学习方案四
+1. 如有较好编程基础，观看学习Rust语言编程教学视频[张汉东的Rust实战课](https://time.geekbang.org/course/intro/100060601)
+
+##### 学习方案五
+1. 如有较好编程基础，观看学习Rust语言编程教学视频[陈天 · Rust 编程第一课](https://time.geekbang.org/column/intro/100085301)
 
 #### 自学材料和练习要求: 
 1. 自学：阅读书籍
@@ -74,7 +91,6 @@
 3.1 初级编程：小练习题
 
  - [Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)
-   
    - 要求：小练习全部通过。代码和README提交在自己在github的公开repo上。
  - [32 Rust Quizes](https://dtolnay.github.io/rust-quiz/1)
    
