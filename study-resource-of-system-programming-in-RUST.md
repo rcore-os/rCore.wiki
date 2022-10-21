@@ -24,7 +24,7 @@
 2. 完成编程小练习[Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)（1~6天）
 
 ##### 学习方案四
-1. 跟着 [清华计算机系大一学生2022暑期课程：Rust程序设计训练](https://lab.cs.tsinghua.edu.cn/rust/) 进行学习 （3~10天）
+1. 跟着 [清华计算机系大一学生2022暑期课程：Rust程序设计训练](https://lab.cs.tsinghua.edu.cn/rust/) （有课程视频回放）进行学习 （3~10天）
 2. 完成编程小练习[Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)（1~6天）
 
 ##### 学习方案五
