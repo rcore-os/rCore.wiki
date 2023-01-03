@@ -69,6 +69,8 @@
    - [Rust语言圣经配套练习](https://practice.rs/) 
  - [Command Line Rust](https://www.oreilly.com/library/view/command-line-rust/9781098109424/)
    - [书籍源码 source code](https://github.com/kyclark/command-line-rust)
+ - [Rust for professionals](https://overexact.com/rust-for-professionals/)
+ - [Rust For Systems Programmers](https://github.com/nrc/r4cppp)
 
 1.2 参考和汇总类
 - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) ：各种常用编程模式的代码片段
