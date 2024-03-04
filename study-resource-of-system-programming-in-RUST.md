@@ -11,8 +11,9 @@
 
 ##### 学习方案一
 
-1. 通过阅读并练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/)) 等，全面梳理一遍 Rust 语法。期间可参考书目：（《Programming Rust》、《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（1~6天）
-2. 尝试完成编程小练习[Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)和中等规模练习，在实践中反复学习。（3~9天）
+1. 通过阅读并练习[带在线练习的The Rust Programming Language书籍（Rust社区认可教程）](https://rust-book.cs.brown.edu/)来学校Rust编程。有[Rust 程序设计语言中文版书籍（Rust社区认可教程）](https://kaisery.github.io/trpl-zh-cn/)（1~6天）
+2. 通过阅读并练习 [《 Rust by Example 》](https://doc.rust-lang.org/rust-by-example/)) 等，全面梳理一遍 Rust 语法。期间可参考书目：（《Programming Rust》、《Rust权威指南》（即官方 Rust Book 中译本）、《Rust编程之道》第二章 、《深入浅出 Rust》等）。（1~6天）
+3. 尝试完成编程小练习[Small exercises to get you used to reading and writing Rust code!](https://github.com/rust-lang/rustlings)和中等规模练习，在实践中反复学习。（3~9天）
 
 ##### 学习方案二
 1. 阅读并学习[Rust语言圣经(Rust教程 Rust Course)](https://course.rs/)（1~6天）
